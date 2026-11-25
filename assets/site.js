@@ -15,9 +15,46 @@
       y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
     })(window, document, "clarity", "script", CLARITY_ID);
   }
+
+  /* ---------- Google (Analytics / Ads): solo si hay ID configurado y el visitante acepta ----------
+     El ID y las etiquetas de conversión se ponen en _fuente/textos.py (MEDICION) y llegan como data-* en <body>. */
+  var GTAG = (document.body.getAttribute("data-gtag") || "").split(/\s+/).filter(Boolean);
+  var googleCargado = false;
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { window.dataLayer.push(arguments); }
+  if (GTAG.length) {
+    gtag("consent", "default", { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "denied" });
+  }
+  function cargarGoogle() {
+    if (!GTAG.length || googleCargado) return;
+    googleCargado = true;
+    gtag("consent", "update", { ad_storage: "granted", ad_user_data: "granted", ad_personalization: "granted", analytics_storage: "granted" });
+    var t = document.createElement("script");
+    t.async = true; t.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(GTAG[0]);
+    document.head.appendChild(t);
+    gtag("js", new Date());
+    GTAG.forEach(function (id) { gtag("config", id); });
+  }
+  function cargarMedicion() { cargarClarity(); cargarGoogle(); }
+
+  /* Clics que importan: registro (Probar gratis) y WhatsApp. Se envían a Clarity y a Google si están cargados. */
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a[href]");
+    if (!a) return;
+    var tipo = a.getAttribute("data-evento") === "whatsapp" || a.href.indexOf("wa.me/") > -1 ? "whatsapp"
+      : a.href.indexOf("panel.presupuesta.net/registro") > -1 ? "registro" : "";
+    if (!tipo) return;
+    if (typeof window.clarity === "function") window.clarity("event", "clic_" + tipo);
+    if (googleCargado) {
+      gtag("event", "clic_" + tipo, { link_url: a.href });
+      var conv = document.body.getAttribute("data-conv-" + tipo);
+      if (conv) gtag("event", "conversion", { send_to: conv });
+    }
+  });
+
   var aviso = document.getElementById("aviso-cookies");
   var decision = leer();
-  if (decision === "si") cargarClarity();
+  if (decision === "si") cargarMedicion();
   else if (decision !== "no" && aviso) aviso.hidden = false;
   if (aviso) {
     aviso.addEventListener("click", function (e) {
@@ -26,7 +63,7 @@
       var v = b.getAttribute("data-cookies");
       guardar(v);
       aviso.hidden = true;
-      if (v === "si") cargarClarity();
+      if (v === "si") cargarMedicion();
     });
   }
   document.querySelectorAll("[data-abrir-cookies]").forEach(function (a) {

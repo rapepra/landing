@@ -10,8 +10,23 @@ TITULAR = {
     "domicilio": "PENDIENTE: dirección completa, 48260 Ermua (Bizkaia)",
     "email": "asistente@presupuesta.net",
     "email_privacidad": "privacidad@presupuesta.net",
-    "telefono": "+34 652 67 93 91",
+    "telefono": "+34 623 81 09 68",
 }
+
+# Perfiles públicos de Presupuesta (LinkedIn, Instagram, YouTube, ficha de Google, Capterra…).
+# Pon las URL completas y vuelve a generar: van al schema (sameAs) y ayudan a que Google y las IAs
+# reconozcan la marca como una entidad. Ejemplo: ["https://www.linkedin.com/company/presupuesta"]
+REDES: list[str] = []
+
+# Anuncios y medición. Se cargan SOLO si el visitante acepta las cookies (modo de consentimiento básico).
+# google_tag: uno o varios ID separados por espacios, p. ej. "G-XXXXXXX AW-123456789".
+# conversion_*: etiqueta de conversión de Google Ads ("AW-123456789/AbCdEf"); vacío = no se envía.
+MEDICION = {
+    "google_tag": "",
+    "conversion_registro": "",
+    "conversion_whatsapp": "",
+}
+CON_ANUNCIOS = bool(MEDICION["google_tag"].strip())
 
 
 def _dato(valor: str) -> str:
@@ -20,13 +35,29 @@ def _dato(valor: str) -> str:
 
 T = {k: _dato(v) for k, v in TITULAR.items()}
 
+if CON_ANUNCIOS:
+    _COOKIES_INTRO = ('<p>Si lo aceptas, usamos <strong>Microsoft Clarity</strong> para ver de forma agregada cómo se navega y mejorar los textos, '
+                      'y las herramientas de <strong>Google</strong> (Analytics y Ads) para medir qué anuncios traen visitas y registros. '
+                      'Si las rechazas, no se carga ninguna.')
+    _COOKIES_GOOGLE = '\n  <tr><td>_ga, _ga_*, _gcl_au, _gcl_aw</td><td>Google</td><td>Medición de visitas y de la eficacia de los anuncios</td><td>De 90 días a 2 años</td></tr>'
+    _PROVEEDOR_GOOGLE = '\n  <li><strong>Google</strong> (Analytics y Ads): medición de visitas y anuncios, solo si lo aceptas.</li>'
+else:
+    _COOKIES_INTRO = ('<p>Esta web no usa cookies de publicidad. Solo, si lo aceptas, <strong>Microsoft Clarity</strong> '
+                      'para ver de forma agregada cómo se navega (clics, desplazamiento) y mejorar los textos.')
+    _COOKIES_GOOGLE = ""
+    _PROVEEDOR_GOOGLE = ""
+
 PREGUNTAS_INICIO = [
+    ("¿Qué es Presupuesta?",
+     "Presupuesta es una app española para hacer presupuestos de obra y reformas con inteligencia artificial. Dictas el trabajo con el móvil y la app lo desglosa en capítulos y partidas con precios ajustados a la provincia de la obra; lo repasas y envías al cliente un PDF con tu logo, NIF, IBAN e IVA. Está pensada para autónomos y pymes de reformas e instalaciones."),
     ("¿Tengo que poner la tarjeta para probarlo?",
      "No. Te registras con tu email y tienes 14 días con todas las funciones, sin tarjeta. Si al terminar no te convence, no pagas nada; tus presupuestos y PDF siguen ahí."),
     ("¿Cuánto cuesta Presupuesta?",
      "24,90 € + IVA al mes, o 249 € + IVA al año (dos meses gratis). Incluye todas las funciones y hasta 100 presupuestos con IA al mes, sin permanencia. Antes tienes 14 días de prueba gratis sin tarjeta. Para empresas con más volumen o varias personas hay un plan a medida."),
     ("¿Para qué oficios sirve?",
      "Para autónomos y pymes de reformas e instalaciones: reformas integrales, albañilería, fontanería, electricidad, pintura, cocinas, baños y locales. Sirve para cualquier trabajo que se presupueste por partidas con medidas y precios."),
+    ("¿En qué se diferencia de Excel o de un programa de mediciones?",
+     "Con Excel o una plantilla escribes cada partida y cada precio a mano. Los programas de mediciones y presupuestos (como Presto o Arquímedes) son muy completos, pero están pensados para técnicos y proyectos, y se usan en el ordenador. Presupuesta está hecha para el profesional que presupuesta en la obra: lo dices en voz alta desde el móvil y en un minuto tienes las partidas, los precios de tu zona y el PDF listo para enviar."),
     ("¿De dónde salen los precios? ¿Son fiables?",
      "La IA parte de precios medios de mercado en España, sin IVA, y Presupuesta los ajusta a la provincia de cada obra. Cuando cambias un precio, lo aprende y lo usa en los siguientes presupuestos; también puedes subir tus presupuestos antiguos en PDF para cargar tus tarifas. Son una base orientativa: el precio final lo decides tú."),
     ("¿Funciona en el móvil? ¿Hay que instalar algo?",
@@ -37,6 +68,8 @@ PREGUNTAS_INICIO = [
      "Sí: el pago se hace con Stripe, que emite la factura con IVA y te deja poner tu NIF o CIF. Te das de baja cuando quieras desde «Mi suscripción», sin permanencia; sigues teniendo acceso hasta el final del periodo pagado."),
     ("¿Mis datos están seguros?",
      "Cada profesional solo ve sus propios clientes y presupuestos, los pagos los gestiona Stripe (nunca vemos tu tarjeta) y no vendemos tus datos a nadie. Lo tienes explicado en la política de privacidad."),
+    ("¿Y si tengo una duda o necesito ayuda?",
+     "Puedes empezar solo, sin hablar con nadie: te registras, rellenas tus datos y dictas tu primer presupuesto. Si te surge una duda, escríbenos por WhatsApp al 623 81 09 68 o a asistente@presupuesta.net y te contesta una persona, normalmente en el día."),
 ]
 
 LEGAL = {
@@ -103,7 +136,7 @@ LEGAL = {
   <li><strong>Anthropic</strong>: IA que genera y edita las partidas a partir de tu descripción.</li>
   <li><strong>OpenAI</strong>: transcripción del audio del dictado.</li>
   <li><strong>Stripe</strong>: cobros y facturas de la suscripción.</li>
-  <li><strong>Microsoft Clarity</strong>: medición del uso de la web, solo si lo aceptas.</li>
+  <li><strong>Microsoft Clarity</strong>: medición del uso de la web, solo si lo aceptas.</li>{_PROVEEDOR_GOOGLE}
 </ul>
 <p>Algunos están fuera del Espacio Económico Europeo (principalmente en EE. UU.). Las transferencias se amparan en el Marco de Privacidad de Datos UE-EE. UU. o en cláusulas contractuales tipo de la Comisión Europea. No vendemos tus datos ni los usamos para publicidad.</p>
 
@@ -114,10 +147,10 @@ LEGAL = {
 <p>Puedes pedir acceso, rectificación, supresión, oposición, limitación y portabilidad de tus datos, y retirar tu consentimiento, escribiendo a <a href="mailto:{TITULAR['email_privacidad']}">{TITULAR['email_privacidad']}</a>. Si crees que no lo hemos hecho bien, puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).</p>
 
 <h2 id="cookies">6. Cookies</h2>
-<p>Esta web no usa cookies de publicidad. Solo, si lo aceptas, <strong>Microsoft Clarity</strong> para ver de forma agregada cómo se navega (clics, desplazamiento) y mejorar los textos. Guardamos tu elección en tu navegador. Puedes cambiarla en cualquier momento en <a href="#" data-abrir-cookies>Configurar cookies</a>.</p>
+{_COOKIES_INTRO} Guardamos tu elección en tu navegador. Puedes cambiarla en cualquier momento en <a href="#" data-abrir-cookies>Configurar cookies</a>.</p>
 <table>
   <tr><th>Cookie</th><th>Proveedor</th><th>Finalidad</th><th>Duración</th></tr>
-  <tr><td>_clck, _clsk, CLID, MUID</td><td>Microsoft Clarity</td><td>Medición y análisis del uso de la web</td><td>De 1 día a 1 año</td></tr>
+  <tr><td>_clck, _clsk, CLID, MUID</td><td>Microsoft Clarity</td><td>Medición y análisis del uso de la web</td><td>De 1 día a 1 año</td></tr>{_COOKIES_GOOGLE}
 </table>
 <p>La aplicación (panel.presupuesta.net) usa solo las cookies técnicas necesarias para mantener tu sesión iniciada.</p>
 """,

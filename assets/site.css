@@ -573,3 +573,36 @@ p { text-wrap: pretty; }
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
   .revelar { opacity: 1; transform: none; }
 }
+
+/* ---------- Botón flotante de WhatsApp (para dudas; comprar no requiere hablar con nadie) ---------- */
+.wa-flotante {
+  position: fixed; right: 20px; bottom: 20px; z-index: 65;
+  display: flex; align-items: center; gap: 10px; padding: 6px 18px 6px 6px;
+  background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: 999px;
+  box-shadow: var(--shadow); text-decoration: none; line-height: 1.2;
+  transition: transform .2s, box-shadow .2s, bottom .3s;
+}
+.wa-flotante:hover { transform: translateY(-2px); box-shadow: var(--shadow-lg); }
+.wa-icono { width: 44px; height: 44px; flex-shrink: 0; border-radius: 50%; background: #25d366; color: #fff; display: grid; place-items: center; }
+.wa-icono svg { width: 26px; height: 26px; }
+.wa-texto strong { display: block; font-size: 15px; }
+.wa-texto small { display: block; color: var(--muted); font-size: 13px; }
+@media (max-width: 760px) {
+  .wa-flotante { right: 14px; bottom: 16px; padding: 0; border: 0; background: transparent; box-shadow: none; }
+  .wa-icono { width: 54px; height: 54px; box-shadow: 0 8px 24px rgba(0, 0, 0, .22); }
+  .wa-icono svg { width: 30px; height: 30px; }
+  .wa-texto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
+  /* Cuando aparece la barra de «Probar», el botón sube para no taparla */
+  .barra-movil.visible ~ .wa-flotante { bottom: 84px; }
+}
+@media print { .wa-flotante { display: none; } }
+
+/* ---------- Comparativa de programas ---------- */
+.tabla-desliza { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--surface); }
+.tabla-comparativa { width: 100%; min-width: 680px; border-collapse: collapse; font-size: 15px; }
+.tabla-comparativa th, .tabla-comparativa td { padding: 12px 14px; border-top: 1px solid var(--line-soft); text-align: left; vertical-align: top; }
+.tabla-comparativa thead th { border-top: 0; background: var(--surface-2); font-size: 13.5px; color: var(--muted); font-weight: 700; }
+.tabla-comparativa tbody th { font-weight: 700; width: 18%; }
+.tabla-comparativa .destacada, .tabla-comparativa thead th:last-child { background: var(--brand-tint); color: var(--ink); font-weight: 600; }
+.tabla-comparativa thead th:last-child { color: var(--brand); }
+@media (prefers-color-scheme: dark) { .tabla-comparativa thead th:last-child { color: #fdba74; } }
