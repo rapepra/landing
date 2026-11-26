@@ -6,10 +6,18 @@ ErrorDocument 404 /404.html
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
+  # OJO: estudios.presupuesta.net se sirve desde public_html/landing_agencia, así que este archivo
+  # también le afecta. Por eso las reglas de dominio solo actúan cuando se entra por presupuesta.net.
+
   # Una sola dirección: https y sin www
+  RewriteCond %{HTTP_HOST} ^(www\.)?presupuesta\.net$ [NC]
   RewriteCond %{HTTPS} off [OR]
   RewriteCond %{HTTP_HOST} ^www\. [NC]
   RewriteRule ^ https://presupuesta.net%{REQUEST_URI} [L,R=301]
+
+  # La carpeta de la web de Estudios no debe verse desde presupuesta.net: a su dominio
+  RewriteCond %{HTTP_HOST} ^(www\.)?presupuesta\.net$ [NC]
+  RewriteRule ^landing_agencia(?:/(.*))?$ https://estudios.presupuesta.net/$1 [L,R=301]
 
   # /index.html → / (evita contenido duplicado)
   RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.html[\s?] [NC]
