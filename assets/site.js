@@ -4,7 +4,7 @@
   var reducido = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   /* ---------- Cookies: Microsoft Clarity solo con permiso ---------- */
-  var CLARITY_ID = "x2haye6mzc";
+  var CLARITY_ID = "znuz9jrsuk";
   var CLAVE = "presupuesta-cookies";
   function leer() { try { return localStorage.getItem(CLAVE); } catch (e) { return null; } }
   function guardar(v) { try { localStorage.setItem(CLAVE, v); } catch (e) { /* modo privado */ } }
