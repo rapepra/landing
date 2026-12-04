@@ -365,6 +365,8 @@ p { text-wrap: pretty; }
 .plan-precio { display: flex; align-items: baseline; gap: 8px; margin: 22px 0 4px; flex-wrap: wrap; }
 .plan-precio b { font-family: var(--font-display); font-weight: 600; font-size: 56px; letter-spacing: -.03em; line-height: 1; }
 .plan-precio span { color: var(--muted); font-weight: 600; }
+.plan-antes { color: var(--muted); font-size: 24px; font-weight: 600; text-decoration: line-through; }
+.plan-antes:empty { display: none; }
 .plan-nota { color: var(--muted); font-size: 15px; min-height: 24px; }
 .plan ul { list-style: none; margin: 24px 0 30px; flex: 1; }
 .plan li { padding: 10px 0; border-top: 1px solid var(--line); font-size: 16px; }

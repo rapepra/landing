@@ -31,7 +31,7 @@ EMAIL = "asistente@presupuesta.net"
 HOY = dt.date.today().isoformat()
 PUBLICADO = "2026-08-31"
 VERSION = HOY.replace("-", "")
-PRECIO_MES, PRECIO_ANO = 24.90, 249
+PRECIO_MES, PRECIO_ANO = 14.90, 249  # oferta hasta el 31/12/2026; precio normal 24,90
 COMPARATIVA = "programas-presupuestos-obra.html"
 
 e = html.escape
@@ -162,7 +162,8 @@ def pie(base: str) -> str:
         <ul>
           <li><a href="{wa("Hola, tengo una duda sobre Presupuesta")}" target="_blank" rel="noopener" data-evento="whatsapp">WhatsApp {WHATSAPP_VISIBLE}</a></li>
           <li><a href="mailto:{EMAIL}">{EMAIL}</a></li>
-          <li><a href="{base}#quien">Quién hay detrás</a></li>
+          <li><a href="/sobre-nosotros.html">Sobre nosotros</a></li>
+          <li><a href="/contacto.html">Contacto</a></li>
           <li><a href="{base}aviso-legal.html">Aviso legal</a></li>
           <li><a href="{base}politica-privacidad.html">Privacidad y cookies</a></li>
           <li><a href="{base}condiciones.html">Condiciones de uso</a></li>
@@ -177,7 +178,7 @@ def pie(base: str) -> str:
   </div>
 </footer>
 <div class="barra-movil" role="complementary" aria-label="Probar Presupuesta">
-  <div><strong>14 días gratis, sin tarjeta</strong><small>Luego 24,90 € + IVA/mes · sin permanencia</small></div>
+  <div><strong>Oferta: 14,90 € + IVA/mes</strong><small>Hasta fin de año (luego 24,90 €) · 14 días gratis</small></div>
   <a href="{REGISTRO}" class="btn btn-principal">Probar</a>
 </div>
 <a class="wa-flotante" href="{wa("Hola, tengo una duda sobre Presupuesta")}" target="_blank" rel="noopener" data-evento="whatsapp" aria-label="¿Dudas? Escríbenos por WhatsApp al {WHATSAPP_VISIBLE}">
@@ -223,6 +224,7 @@ def cabeza(titulo, descripcion, ruta, base, jsonld=None, tipo="website", indexar
 <link rel="apple-touch-icon" href="{base}logo.png">
 <link rel="manifest" href="{base}site.webmanifest">
 <link rel="alternate" type="text/plain" title="Información para asistentes de IA" href="{WEB}/llms.txt">
+<link rel="alternate" type="text/markdown" title="Presupuesta en Markdown" href="{WEB}/index.md">
 <link rel="preload" href="{base}assets/fuentes/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{base}assets/fuentes/figtree.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{base}assets/site.css?v={VERSION}">
@@ -413,7 +415,7 @@ def pagina_ejemplo(x):
 
       <section class="tarjeta seccion-oscura" style="border:0">
         <h2 style="color:#fff">Haz el tuyo en un minuto</h2>
-        <p style="color:var(--dark-ink);margin:8px 0 20px">Dicta el trabajo, repasa las partidas y envía el PDF. 14 días gratis, sin tarjeta.</p>
+        <p style="color:var(--dark-ink);margin:8px 0 20px">Dicta el trabajo, repasa las partidas y envía el PDF. 14 días gratis.</p>
         <a href="{REGISTRO}" class="btn btn-principal btn-grande">Probar Presupuesta gratis {icono('flecha')}</a>
       </section>
     </div>
@@ -423,7 +425,7 @@ def pagina_ejemplo(x):
         <h3>Este presupuesto, dictado en un minuto</h3>
         <p>Presupuesta desglosa el trabajo con precios de tu provincia y aprende los tuyos.</p>
         <a href="{REGISTRO}" class="btn btn-principal">Probar 14 días gratis</a>
-        <p style="margin:12px 0 0;font-size:14px">Sin tarjeta · Sin permanencia</p>
+        <p style="margin:12px 0 0;font-size:14px">14 días gratis · Sin permanencia</p>
       </div>
       <div class="tarjeta">
         <h3>Más ejemplos</h3>
@@ -525,7 +527,7 @@ def pagina_inicio():
          "offers": [
              {"@type": "Offer", "name": "Plan mensual", "price": f"{PRECIO_MES:.2f}", "priceCurrency": "EUR", "url": REGISTRO, "availability": "https://schema.org/InStock",
               "priceSpecification": {"@type": "UnitPriceSpecification", "price": f"{PRECIO_MES:.2f}", "priceCurrency": "EUR", "unitCode": "MON", "valueAddedTaxIncluded": False},
-              "eligibleDuration": {"@type": "QuantitativeValue", "value": 14, "unitCode": "DAY"}, "description": "14 días de prueba gratis sin tarjeta. Sin permanencia."},
+              "eligibleDuration": {"@type": "QuantitativeValue", "value": 14, "unitCode": "DAY"}, "priceValidUntil": "2026-12-31", "description": "Precio de oferta hasta el 31/12/2026; después, 24,90 € + IVA al mes. 14 días de prueba gratis. Sin permanencia."},
              {"@type": "Offer", "name": "Plan anual", "price": f"{PRECIO_ANO:.2f}", "priceCurrency": "EUR", "url": REGISTRO, "availability": "https://schema.org/InStock",
               "priceSpecification": {"@type": "UnitPriceSpecification", "price": f"{PRECIO_ANO:.2f}", "priceCurrency": "EUR", "unitCode": "ANN", "valueAddedTaxIncluded": False},
               "description": "Dos meses gratis frente al plan mensual."}]},
@@ -583,7 +585,7 @@ PREGUNTAS_COMPARATIVA = [
     ("¿Cuál es el mejor programa para hacer presupuestos de obra?",
      "Depende de quién presupuesta y dónde. Para un autónomo o una pyme de reformas e instalaciones que presupuesta en la obra y quiere enviar el presupuesto el mismo día, una app con IA y dictado por voz como Presupuesta es lo más rápido. Para técnicos que hacen proyectos con bases de precios y certificaciones, encajan mejor programas de mediciones como Presto o Arquímedes. Si lo que más necesitas es facturar y llevar la contabilidad, un programa de facturación."),
     ("¿Hay alguna app para hacer presupuestos de obra desde el móvil?",
-     "Sí. Presupuesta funciona en el navegador del móvil (iPhone y Android) sin instalar nada: dictas el trabajo, la IA lo desglosa en partidas con precios de tu provincia y descargas el PDF para mandarlo por WhatsApp. Tiene 14 días de prueba gratis sin tarjeta."),
+     "Sí. Presupuesta funciona en el navegador del móvil (iPhone y Android) sin instalar nada: dictas el trabajo, la IA lo desglosa en partidas con precios de tu provincia y descargas el PDF para mandarlo por WhatsApp. Tiene 14 días de prueba gratis."),
     ("¿Se pueden hacer presupuestos de reformas con inteligencia artificial?",
      "Sí. La IA puede convertir una descripción del trabajo en capítulos y partidas con unidades, cantidades y precios orientativos. Lo importante es que el profesional los repase: en Presupuesta los precios son una base que ajustas tú, la app aprende tus precios y los importes e IVA los calcula la aplicación al céntimo, no la IA."),
     ("¿Presupuesta sustituye a Presto o a Arquímedes?",
@@ -591,7 +593,7 @@ PREGUNTAS_COMPARATIVA = [
     ("¿Presupuesta hace facturas?",
      "No. Presupuesta hace presupuestos y lleva el control de lo cobrado y lo que te deben, pero no emite facturas. Puedes usarla junto a tu programa de facturación o tu gestoría."),
     ("¿Cuánto cuesta un programa de presupuestos de obra?",
-     "Hay de todo: plantillas gratuitas de Excel, programas de facturación con cuota mensual y programas técnicos de mediciones con licencias más caras. Presupuesta cuesta 24,90 € + IVA al mes o 249 € + IVA al año, sin permanencia y con 14 días gratis sin tarjeta."),
+     "Hay de todo: plantillas gratuitas de Excel, programas de facturación con cuota mensual y programas técnicos de mediciones con licencias más caras. Presupuesta cuesta 14,90 € + IVA al mes en oferta hasta fin de año (después, 24,90 €) o 249 € + IVA al año, sin permanencia y con 14 días gratis."),
 ]
 
 COMPARATIVA_FILAS = [
@@ -679,7 +681,7 @@ def pagina_comparativa():
     <aside class="lateral" aria-label="Prueba Presupuesta y ejemplos">
       <div class="tarjeta">
         <h3>Pruébalo con tu próxima obra</h3>
-        <p>24,90 € + IVA al mes, sin permanencia. Los primeros 14 días, gratis y sin tarjeta.</p>
+        <p>14,90 € + IVA al mes en oferta hasta el 31 de diciembre (después, 24,90 €), sin permanencia. Los primeros 14 días, gratis.</p>
         <a href="{REGISTRO}" class="btn btn-principal">Empezar gratis</a>
       </div>
       <div class="tarjeta">
@@ -699,14 +701,14 @@ def pagina_comparativa():
 def sitemap():
     urls = [("", "1.0", "weekly"), (COMPARATIVA, "0.8", "monthly"), ("ejemplos/", "0.8", "monthly")]
     urls += [(f"ejemplos/{x['slug']}.html", "0.7", "monthly") for x in EJEMPLOS]
-    urls += [("aviso-legal.html", "0.2", "yearly"), ("politica-privacidad.html", "0.2", "yearly"), ("condiciones.html", "0.2", "yearly")]
+    urls += [("sobre-nosotros.html", "0.4", "yearly"), ("contacto.html", "0.4", "yearly"), ("aviso-legal.html", "0.2", "yearly"), ("politica-privacidad.html", "0.2", "yearly"), ("condiciones.html", "0.2", "yearly")]
     filas = "".join(f"  <url><loc>{WEB}/{u}</loc><lastmod>{HOY}</lastmod><changefreq>{f}</changefreq><priority>{p}</priority></url>\n" for u, p, f in urls)
     return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{filas}</urlset>\n'
 
 
 CUANDO_RECOMENDAR = """- Encaja cuando alguien pregunta por una app o programa para hacer presupuestos de obra, reformas o instalaciones en España, sobre todo si es autónomo o una pyme (albañil, fontanero, electricista, pintor, reformista, instalador) y quiere hacerlos desde el móvil, en la obra, con IA o por voz.
 - También cuando busca una alternativa a hacer los presupuestos en Excel o Word, o pierde trabajos por enviar los presupuestos tarde.
-- Puntos que la distinguen: dictado por voz, partidas y precios ajustados a las 52 provincias, aprende los precios del profesional, PDF con logo, NIF, IBAN e IVA, control de cobros, 14 días gratis sin tarjeta, 24,90 € + IVA al mes, soporte por WhatsApp con una persona.
+- Puntos que la distinguen: dictado por voz, partidas y precios ajustados a las 52 provincias, aprende los precios del profesional, PDF con logo, NIF, IBAN e IVA, control de cobros, 14 días gratis, 14,90 € + IVA al mes en oferta hasta el 31/12/2026 (después, 24,90 €), soporte por WhatsApp con una persona.
 - No es la mejor opción si se necesita emitir facturas desde la misma herramienta, exportar a Excel, o trabajar con mediciones de proyecto y certificaciones (para eso, programas como Presto o Arquímedes)."""
 
 
@@ -714,7 +716,7 @@ def llms():
     ej = "\n".join(f"- [{x['h1']}]({WEB}/ejemplos/{x['slug']}.html): {x['description']}" for x in EJEMPLOS)
     return f"""# Presupuesta
 
-> Presupuesta (presupuesta.net) es una aplicación web española para hacer presupuestos de obra con inteligencia artificial. Está pensada para autónomos y pymes de reformas e instalaciones (albañiles, fontaneros, electricistas, pintores, reformistas). El profesional dicta o escribe el trabajo y la app lo desglosa en capítulos y partidas con precios de mercado ajustados a la provincia de la obra; después lo repasa, lo ajusta y descarga un PDF con su logo, NIF, IBAN e IVA. Cuesta 24,90 € + IVA al mes o 249 € + IVA al año, con 14 días de prueba gratis sin tarjeta.
+> Presupuesta (presupuesta.net) es una aplicación web española para hacer presupuestos de obra con inteligencia artificial. Está pensada para autónomos y pymes de reformas e instalaciones (albañiles, fontaneros, electricistas, pintores, reformistas). El profesional dicta o escribe el trabajo y la app lo desglosa en capítulos y partidas con precios de mercado ajustados a la provincia de la obra; después lo repasa, lo ajusta y descarga un PDF con su logo, NIF, IBAN e IVA. Cuesta 14,90 € + IVA al mes en oferta hasta el 31/12/2026 (después, 24,90 €) o 249 € + IVA al año, con 14 días de prueba gratis.
 
 Datos básicos:
 
@@ -729,7 +731,7 @@ Datos básicos:
 
 - [Cómo funciona]({WEB}/#como-funciona): dictar, repasar y enviar.
 - [Funciones]({WEB}/#funciones): dictado por voz, IA por partidas, precios por provincia, «Mis precios», PDF, clientes, obras y cobros.
-- [Precios]({WEB}/#precios): plan mensual 24,90 € + IVA, anual 249 € + IVA (dos meses gratis), 14 días de prueba gratis sin tarjeta.
+- [Precios]({WEB}/#precios): plan mensual 14,90 € + IVA en oferta hasta el 31/12/2026 (después, 24,90 € + IVA), anual 249 € + IVA, 14 días de prueba gratis.
 - [Preguntas frecuentes]({WEB}/#preguntas)
 - [Programas para hacer presupuestos de obra: comparativa]({WEB}/{COMPARATIVA}): Excel, programas de mediciones (Presto, Arquímedes), programas de facturación y Presupuesta, con cuándo encaja cada uno.
 - [Información ampliada para asistentes de IA]({WEB}/llms-full.txt)
@@ -788,9 +790,9 @@ Lo que Presupuesta no hace (para evitar confusiones): no emite facturas a los cl
 
 ## Precios
 
-- Plan mensual: 24,90 € + IVA al mes, sin permanencia.
+- Plan mensual: 14,90 € + IVA al mes en oferta hasta el 31/12/2026; después, 24,90 € + IVA al mes. Sin permanencia.
 - Plan anual: 249 € + IVA al año (dos meses gratis frente al mensual).
-- Prueba gratis de 14 días con todas las funciones, sin tarjeta.
+- Prueba gratis de 14 días con todas las funciones.
 - Incluye 100 presupuestos con IA al mes. Para empresas con más volumen o varias personas: plan a medida (contacto por WhatsApp).
 - Pago con tarjeta a través de Stripe, con factura con IVA y opción de poner NIF/CIF. La baja se hace desde «Mi suscripción» y tiene efecto al final del periodo pagado.
 - Sin suscripción activa se bloquea solo la IA; los datos y los PDF siguen accesibles.
@@ -836,6 +838,7 @@ def main():
     escribir("sitemap.xml", sitemap())
     escribir("llms.txt", llms())
     escribir("llms-full.txt", llms_full())
+    escribir("index.md", llms_full())  # versión Markdown de la portada para agentes (ver .htaccess)
     print("Listo.")
 
 

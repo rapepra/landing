@@ -51,9 +51,9 @@ PREGUNTAS_INICIO = [
     ("¿Qué es Presupuesta?",
      "Presupuesta es una app española para hacer presupuestos de obra y reformas con inteligencia artificial. Dictas el trabajo con el móvil y la app lo desglosa en capítulos y partidas con precios ajustados a la provincia de la obra; lo repasas y envías al cliente un PDF con tu logo, NIF, IBAN e IVA. Está pensada para autónomos y pymes de reformas e instalaciones."),
     ("¿Tengo que poner la tarjeta para probarlo?",
-     "No. Te registras con tu email y tienes 14 días con todas las funciones, sin tarjeta. Si al terminar no te convence, no pagas nada; tus presupuestos y PDF siguen ahí."),
+     "Sí, te pedimos la tarjeta al registrarte, pero puedes cancelar cuando quieras. Tienes 14 días gratis con todas las funciones y no hay permanencia: te das de baja desde «Mi suscripción» en un momento. El pago se gestiona con Stripe y nunca vemos tu tarjeta."),
     ("¿Cuánto cuesta Presupuesta?",
-     "24,90 € + IVA al mes, o 249 € + IVA al año (dos meses gratis). Incluye todas las funciones y hasta 100 presupuestos con IA al mes, sin permanencia. Antes tienes 14 días de prueba gratis sin tarjeta. Para empresas con más volumen o varias personas hay un plan a medida."),
+     "Hasta el 31 de diciembre de 2026, en oferta: 14,90 € + IVA al mes (después, 24,90 € + IVA al mes), o 249 € + IVA al año. Incluye todas las funciones y hasta 100 presupuestos con IA al mes, sin permanencia. Antes tienes 14 días de prueba gratis. Para empresas con más volumen o varias personas hay un plan a medida."),
     ("¿Para qué oficios sirve?",
      "Para autónomos y pymes de reformas e instalaciones: reformas integrales, albañilería, fontanería, electricidad, pintura, cocinas, baños y locales. Sirve para cualquier trabajo que se presupueste por partidas con medidas y precios."),
     ("¿En qué se diferencia de Excel o de un programa de mediciones?",
@@ -73,6 +73,40 @@ PREGUNTAS_INICIO = [
 ]
 
 LEGAL = {
+    "sobre": {
+        "archivo": "sobre-nosotros.html",
+        "title": "Sobre nosotros",
+        "h1": "Sobre nosotros",
+        "description": "Quién hace Presupuesta, la app de presupuestos de obra con IA hecha en Ermua (Bizkaia) para autónomos y pymes de reformas.",
+        "cuerpo": f"""
+<p>Presupuesta es una app para hacer presupuestos de obra y reformas con inteligencia artificial, pensada para autónomos y pymes de reformas e instalaciones en España.</p>
+<h2>Quién hay detrás</h2>
+<p>Soy {FUNDADOR['nombre']}. Desde Ermua (Bizkaia) hago webs para empresas de reformas con <a href="https://estudios.presupuesta.net">Presupuesta Estudios</a>, y veía siempre lo mismo: presupuestos que salían tarde o no salían. Presupuesta es la herramienta que me habría gustado darles: dictas el trabajo en la obra y en un minuto tienes el presupuesto en PDF, listo para enviar.</p>
+<h2>Cómo trabajamos</h2>
+<ul>
+  <li>Soporte por WhatsApp con una persona, no con un bot.</li>
+  <li>Sin permanencia: te das de baja cuando quieras.</li>
+  <li>Tus datos son tuyos: no los vendemos y los pagos los gestiona Stripe.</li>
+</ul>
+<p>¿Quieres hablar con nosotros? Mira la página de <a href="/contacto.html">contacto</a>.</p>
+""",
+    },
+    "contacto": {
+        "archivo": "contacto.html",
+        "title": "Contacto",
+        "h1": "Contacto",
+        "description": "Contacta con Presupuesta por WhatsApp, teléfono o email. Te responde una persona.",
+        "cuerpo": f"""
+<p>¿Tienes una duda sobre Presupuesta, quieres una demo o necesitas ayuda con tu cuenta? Escríbenos y te responde una persona.</p>
+<ul>
+  <li><strong>WhatsApp y teléfono:</strong> <a href="https://wa.me/34623810968" target="_blank" rel="noopener" data-evento="whatsapp">{TITULAR['telefono']}</a></li>
+  <li><strong>Email:</strong> <a href="mailto:{TITULAR['email']}">{TITULAR['email']}</a></li>
+  <li><strong>Privacidad y datos:</strong> <a href="mailto:{TITULAR['email_privacidad']}">{TITULAR['email_privacidad']}</a></li>
+  <li><strong>Dónde estamos:</strong> Ermua (Bizkaia), España</li>
+</ul>
+<p>Si eres una empresa con más volumen o varias personas, cuéntanos tu caso por WhatsApp y te preparamos una propuesta a medida.</p>
+""",
+    },
     "aviso": {
         "archivo": "aviso-legal.html",
         "title": "Aviso legal",
@@ -170,11 +204,11 @@ LEGAL = {
 <p>Necesitas una cuenta con un email válido. Eres responsable de guardar tu contraseña y de que los datos de tu negocio sean correctos. El servicio está dirigido a profesionales: al registrarte declaras que lo usas para tu actividad.</p>
 
 <h2>3. Prueba gratis</h2>
-<p>Al registrarte tienes 14 días de prueba con todas las funciones y sin tarjeta. Al terminar, si no te suscribes, se desactivan las funciones de IA (generar, editar con IA, dictar e importar PDF); tus datos y PDF siguen disponibles.</p>
+<p>Al registrarte tienes 14 días de prueba con todas las funciones. Al terminar, si no te suscribes, se desactivan las funciones de IA (generar, editar con IA, dictar e importar PDF); tus datos y PDF siguen disponibles.</p>
 
 <h2>4. Precio y pago</h2>
 <ul>
-  <li>Plan mensual: 24,90 € + IVA al mes. Plan anual: 249 € + IVA al año.</li>
+  <li>Plan mensual: 14,90 € + IVA al mes, precio de oferta para las altas hasta el 31 de diciembre de 2026; después, 24,90 € + IVA al mes. Plan anual: 249 € + IVA al año.</li>
   <li>El cobro es por adelantado al inicio de cada periodo, con tarjeta, a través de Stripe, que emite la factura.</li>
   <li>Incluye hasta 100 presupuestos generados con IA al mes por cuenta.</li>
   <li>Si cambiamos el precio, te avisaremos con al menos 30 días de antelación y podrás darte de baja antes.</li>

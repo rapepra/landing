@@ -230,3 +230,36 @@
     mostrar(2, false);
   }
 })();
+
+// WebMCP: herramientas para asistentes de IA que navegan con el usuario (si el navegador lo admite)
+(function () {
+  "use strict";
+  var mc = navigator.modelContext;
+  if (!mc || typeof mc.registerTool !== "function") return;
+  function texto(t) { return { content: [{ type: "text", text: t }] }; }
+  var herramientas = [
+    { name: "informacion_presupuesta",
+      description: "Devuelve información actualizada de Presupuesta (qué es, funciones, precios, prueba gratis y contacto) en texto.",
+      inputSchema: { type: "object", properties: {} },
+      execute: function () {
+        return fetch("/llms-full.txt").then(function (r) { return r.text(); }).then(texto);
+      } },
+    { name: "ver_precios",
+      description: "Lleva al usuario a la sección de precios de Presupuesta.",
+      inputSchema: { type: "object", properties: {} },
+      execute: function () { location.href = "/#precios"; return texto("Mostrando los precios de Presupuesta."); } },
+    { name: "empezar_prueba_gratis",
+      description: "Abre el registro de Presupuesta para empezar la prueba gratis de 14 días.",
+      inputSchema: { type: "object", properties: {} },
+      execute: function () { location.href = "https://panel.presupuesta.net/registro"; return texto("Abriendo el registro de Presupuesta."); } },
+    { name: "contactar_por_whatsapp",
+      description: "Abre WhatsApp para escribir a Presupuesta con un mensaje.",
+      inputSchema: { type: "object", properties: { mensaje: { type: "string", description: "Mensaje para Presupuesta" } } },
+      execute: function (args) {
+        var m = (args && args.mensaje) || "Hola, tengo una duda sobre Presupuesta";
+        window.open("https://wa.me/34623810968?text=" + encodeURIComponent(m), "_blank", "noopener");
+        return texto("Abriendo WhatsApp con Presupuesta.");
+      } }
+  ];
+  herramientas.forEach(function (h) { try { mc.registerTool(h); } catch (e) { /* ya registrada o no admitida */ } });
+})();

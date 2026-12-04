@@ -19,6 +19,11 @@ ErrorDocument 404 /404.html
   RewriteCond %{HTTP_HOST} ^(www\.)?presupuesta\.net$ [NC]
   RewriteRule ^landing_agencia(?:/(.*))?$ https://estudios.presupuesta.net/$1 [L,R=301]
 
+  # Agentes que piden Markdown (Accept: text/markdown) reciben la portada en Markdown
+  RewriteCond %{HTTP_HOST} ^(www\.)?presupuesta\.net$ [NC]
+  RewriteCond %{HTTP:Accept} text/markdown [NC]
+  RewriteRule ^(index\.html)?$ /index.md [L]
+
   # /index.html → / (evita contenido duplicado)
   RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.html[\s?] [NC]
   RewriteRule ^ /%1 [L,R=301]
@@ -32,12 +37,19 @@ ErrorDocument 404 /404.html
 </IfModule>
 
 <IfModule mod_headers.c>
+  # Solo para presupuesta.net (este archivo también afecta a estudios.presupuesta.net)
+  SetEnvIfNoCase Host ^(www\.)?presupuesta\.net$ ES_PRESUPUESTA
+  Header always set Link "</llms.txt>; rel=describedby, </index.md>; rel=alternate, </sitemap.xml>; rel=sitemap" env=ES_PRESUPUESTA
+  Header always append Vary "Accept" env=ES_PRESUPUESTA
   Header always set X-Content-Type-Options "nosniff"
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
   Header always set X-Frame-Options "SAMEORIGIN"
   Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
   <FilesMatch "\.(txt|xml)$">
     Header set Content-Type "text/plain; charset=utf-8"
+  </FilesMatch>
+  <FilesMatch "\.md$">
+    Header set Content-Type "text/markdown; charset=utf-8"
   </FilesMatch>
   <FilesMatch "sitemap\.xml$">
     Header set Content-Type "application/xml; charset=utf-8"
@@ -46,6 +58,7 @@ ErrorDocument 404 /404.html
 
 <IfModule mod_mime.c>
   AddType font/woff2 .woff2
+  AddType text/markdown .md
   AddType application/manifest+json .webmanifest
   AddType image/svg+xml .svg
   AddDefaultCharset utf-8
