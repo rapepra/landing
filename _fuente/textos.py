@@ -53,7 +53,7 @@ PREGUNTAS_INICIO = [
     ("¿Tengo que poner la tarjeta para probarlo?",
      "Sí, te pedimos la tarjeta al registrarte, pero puedes cancelar cuando quieras. Tienes 14 días gratis con todas las funciones y no hay permanencia: te das de baja desde «Mi suscripción» en un momento. El pago se gestiona con Stripe y nunca vemos tu tarjeta."),
     ("¿Cuánto cuesta Presupuesta?",
-     "Hasta el 31 de diciembre de 2026, en oferta: 14,90 € + IVA al mes (después, 24,90 € + IVA al mes), o 249 € + IVA al año. Incluye todas las funciones y hasta 100 presupuestos con IA al mes, sin permanencia. Antes tienes 14 días de prueba gratis. Para empresas con más volumen o varias personas hay un plan a medida."),
+     "Hasta el 31 de diciembre de 2026, en oferta: 14,90 € + IVA al mes (después, 24,90 € + IVA al mes), o 164 € + IVA al año hasta el 24 de diciembre de 2026, con presupuestos con IA ilimitados (a partir de 2027 el plan anual costará más). Incluye todas las funciones (el plan mensual, hasta 100 presupuestos con IA al mes), sin permanencia. Antes tienes 14 días de prueba gratis. Para empresas con más volumen o varias personas hay un plan a medida."),
     ("¿Para qué oficios sirve?",
      "Para autónomos y pymes de reformas e instalaciones: reformas integrales, albañilería, fontanería, electricidad, pintura, cocinas, baños y locales. Sirve para cualquier trabajo que se presupueste por partidas con medidas y precios."),
     ("¿En qué se diferencia de Excel o de un programa de mediciones?",
@@ -208,9 +208,9 @@ LEGAL = {
 
 <h2>4. Precio y pago</h2>
 <ul>
-  <li>Plan mensual: 14,90 € + IVA al mes, precio de oferta para las altas hasta el 31 de diciembre de 2026; después, 24,90 € + IVA al mes. Plan anual: 249 € + IVA al año.</li>
+  <li>Plan mensual: 14,90 € + IVA al mes, precio de oferta para las altas hasta el 31 de diciembre de 2026; después, 24,90 € + IVA al mes. Plan anual: 164 € + IVA al año para las altas hasta el 24 de diciembre de 2026, con presupuestos con IA ilimitados; las renovaciones y altas posteriores se cobran al precio vigente, del que avisaremos con antelación.</li>
   <li>El cobro es por adelantado al inicio de cada periodo, con tarjeta, a través de Stripe, que emite la factura.</li>
-  <li>Incluye hasta 100 presupuestos generados con IA al mes por cuenta.</li>
+  <li>El plan mensual incluye hasta 100 presupuestos generados con IA al mes por cuenta; el plan anual de la oferta de Navidad, ilimitados.</li>
   <li>Si cambiamos el precio, te avisaremos con al menos 30 días de antelación y podrás darte de baja antes.</li>
 </ul>
 

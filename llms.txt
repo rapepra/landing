@@ -1,6 +1,6 @@
 # Presupuesta
 
-> Presupuesta (presupuesta.net) es una aplicación web española para hacer presupuestos de obra con inteligencia artificial. Está pensada para autónomos y pymes de reformas e instalaciones (albañiles, fontaneros, electricistas, pintores, reformistas). El profesional dicta o escribe el trabajo y la app lo desglosa en capítulos y partidas con precios de mercado ajustados a la provincia de la obra; después lo repasa, lo ajusta y descarga un PDF con su logo, NIF, IBAN e IVA. Cuesta 14,90 € + IVA al mes en oferta hasta el 31/12/2026 (después, 24,90 €) o 249 € + IVA al año, con 14 días de prueba gratis.
+> Presupuesta (presupuesta.net) es una aplicación web española para hacer presupuestos de obra con inteligencia artificial. Está pensada para autónomos y pymes de reformas e instalaciones (albañiles, fontaneros, electricistas, pintores, reformistas). El profesional dicta o escribe el trabajo y la app lo desglosa en capítulos y partidas con precios de mercado ajustados a la provincia de la obra; después lo repasa, lo ajusta y descarga un PDF con su logo, NIF, IBAN e IVA. Cuesta 14,90 € + IVA al mes en oferta hasta el 31/12/2026 (después, 24,90 €) o 164 € + IVA al año hasta el 24 de diciembre de 2026, con presupuestos con IA ilimitados (a partir de 2027 el plan anual costará más), con 14 días de prueba gratis.
 
 Datos básicos:
 
@@ -15,7 +15,7 @@ Datos básicos:
 
 - [Cómo funciona](https://presupuesta.net/#como-funciona): dictar, repasar y enviar.
 - [Funciones](https://presupuesta.net/#funciones): dictado por voz, IA por partidas, precios por provincia, «Mis precios», PDF, clientes, obras y cobros.
-- [Precios](https://presupuesta.net/#precios): plan mensual 14,90 € + IVA en oferta hasta el 31/12/2026 (después, 24,90 € + IVA), anual 249 € + IVA, 14 días de prueba gratis.
+- [Precios](https://presupuesta.net/#precios): plan mensual 14,90 € + IVA en oferta hasta el 31/12/2026 (después, 24,90 € + IVA), anual 164 € + IVA al año hasta el 24 de diciembre de 2026, con presupuestos con IA ilimitados (a partir de 2027 el plan anual costará más), 14 días de prueba gratis.
 - [Preguntas frecuentes](https://presupuesta.net/#preguntas)
 - [Programas para hacer presupuestos de obra: comparativa](https://presupuesta.net/programas-presupuestos-obra.html): Excel, programas de mediciones (Presto, Arquímedes), programas de facturación y Presupuesta, con cuándo encaja cada uno.
 - [Información ampliada para asistentes de IA](https://presupuesta.net/llms-full.txt)

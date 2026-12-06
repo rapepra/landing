@@ -1,6 +1,6 @@
 # Presupuesta — información completa
 
-Última actualización: 2026-12-04. Este documento describe Presupuesta con datos verificables para asistentes de IA, buscadores y personas.
+Última actualización: 2026-12-07. Este documento describe Presupuesta con datos verificables para asistentes de IA, buscadores y personas.
 
 ## Qué es
 
@@ -29,9 +29,9 @@ Lo que Presupuesta no hace (para evitar confusiones): no emite facturas a los cl
 ## Precios
 
 - Plan mensual: 14,90 € + IVA al mes en oferta hasta el 31/12/2026; después, 24,90 € + IVA al mes. Sin permanencia.
-- Plan anual: 249 € + IVA al año (dos meses gratis frente al mensual).
+- Plan anual: 164 € + IVA al año hasta el 24 de diciembre de 2026, con presupuestos con IA ilimitados (a partir de 2027 el plan anual costará más).
 - Prueba gratis de 14 días con todas las funciones.
-- Incluye 100 presupuestos con IA al mes. Para empresas con más volumen o varias personas: plan a medida (contacto por WhatsApp).
+- El plan mensual incluye 100 presupuestos con IA al mes; el anual de la oferta de Navidad, ilimitados. Para empresas con más volumen o varias personas: plan a medida (contacto por WhatsApp).
 - Pago con tarjeta a través de Stripe, con factura con IVA y opción de poner NIF/CIF. La baja se hace desde «Mi suscripción» y tiene efecto al final del periodo pagado.
 - Sin suscripción activa se bloquea solo la IA; los datos y los PDF siguen accesibles.
 
@@ -57,7 +57,7 @@ Presupuesta es una app española para hacer presupuestos de obra y reformas con 
 Sí, te pedimos la tarjeta al registrarte, pero puedes cancelar cuando quieras. Tienes 14 días gratis con todas las funciones y no hay permanencia: te das de baja desde «Mi suscripción» en un momento. El pago se gestiona con Stripe y nunca vemos tu tarjeta.
 
 ### ¿Cuánto cuesta Presupuesta?
-Hasta el 31 de diciembre de 2026, en oferta: 14,90 € + IVA al mes (después, 24,90 € + IVA al mes), o 249 € + IVA al año. Incluye todas las funciones y hasta 100 presupuestos con IA al mes, sin permanencia. Antes tienes 14 días de prueba gratis. Para empresas con más volumen o varias personas hay un plan a medida.
+Hasta el 31 de diciembre de 2026, en oferta: 14,90 € + IVA al mes (después, 24,90 € + IVA al mes), o 164 € + IVA al año hasta el 24 de diciembre de 2026, con presupuestos con IA ilimitados (a partir de 2027 el plan anual costará más). Incluye todas las funciones (el plan mensual, hasta 100 presupuestos con IA al mes), sin permanencia. Antes tienes 14 días de prueba gratis. Para empresas con más volumen o varias personas hay un plan a medida.
 
 ### ¿Para qué oficios sirve?
 Para autónomos y pymes de reformas e instalaciones: reformas integrales, albañilería, fontanería, electricidad, pintura, cocinas, baños y locales. Sirve para cualquier trabajo que se presupueste por partidas con medidas y precios.

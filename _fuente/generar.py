@@ -31,7 +31,7 @@ EMAIL = "asistente@presupuesta.net"
 HOY = dt.date.today().isoformat()
 PUBLICADO = "2026-08-31"
 VERSION = HOY.replace("-", "")
-PRECIO_MES, PRECIO_ANO = 14.90, 249  # oferta hasta el 31/12/2026; precio normal 24,90
+PRECIO_MES, PRECIO_ANO = 14.90, 164  # mensual: oferta hasta el 31/12/2026 (normal 24,90) · anual: oferta de Navidad hasta el 24/12/2026, ilimitado
 COMPARATIVA = "programas-presupuestos-obra.html"
 
 e = html.escape
@@ -530,7 +530,7 @@ def pagina_inicio():
               "eligibleDuration": {"@type": "QuantitativeValue", "value": 14, "unitCode": "DAY"}, "priceValidUntil": "2026-12-31", "description": "Precio de oferta hasta el 31/12/2026; después, 24,90 € + IVA al mes. 14 días de prueba gratis. Sin permanencia."},
              {"@type": "Offer", "name": "Plan anual", "price": f"{PRECIO_ANO:.2f}", "priceCurrency": "EUR", "url": REGISTRO, "availability": "https://schema.org/InStock",
               "priceSpecification": {"@type": "UnitPriceSpecification", "price": f"{PRECIO_ANO:.2f}", "priceCurrency": "EUR", "unitCode": "ANN", "valueAddedTaxIncluded": False},
-              "description": "Dos meses gratis frente al plan mensual."}]},
+              "priceValidUntil": "2026-12-24", "description": "Oferta de Navidad para altas hasta el 24/12/2026: presupuestos con IA ilimitados. En 2027 el plan anual sube de precio."}]},
         faq_ld(PREGUNTAS_INICIO)]}
     return f"""{cabeza('Presupuesta: app de presupuestos de obra con IA en un minuto',
                  'Dicta el trabajo en la obra y Presupuesta lo desglosa en partidas con precios de tu provincia. PDF con tu logo y control de cobros. 14 días gratis.',
@@ -593,7 +593,7 @@ PREGUNTAS_COMPARATIVA = [
     ("¿Presupuesta hace facturas?",
      "No. Presupuesta hace presupuestos y lleva el control de lo cobrado y lo que te deben, pero no emite facturas. Puedes usarla junto a tu programa de facturación o tu gestoría."),
     ("¿Cuánto cuesta un programa de presupuestos de obra?",
-     "Hay de todo: plantillas gratuitas de Excel, programas de facturación con cuota mensual y programas técnicos de mediciones con licencias más caras. Presupuesta cuesta 14,90 € + IVA al mes en oferta hasta fin de año (después, 24,90 €) o 249 € + IVA al año, sin permanencia y con 14 días gratis."),
+     "Hay de todo: plantillas gratuitas de Excel, programas de facturación con cuota mensual y programas técnicos de mediciones con licencias más caras. Presupuesta cuesta 14,90 € + IVA al mes en oferta hasta fin de año (después, 24,90 €) o 164 € + IVA al año hasta el 24 de diciembre de 2026, con presupuestos con IA ilimitados (a partir de 2027 el plan anual costará más), sin permanencia y con 14 días gratis."),
 ]
 
 COMPARATIVA_FILAS = [
@@ -716,7 +716,7 @@ def llms():
     ej = "\n".join(f"- [{x['h1']}]({WEB}/ejemplos/{x['slug']}.html): {x['description']}" for x in EJEMPLOS)
     return f"""# Presupuesta
 
-> Presupuesta (presupuesta.net) es una aplicación web española para hacer presupuestos de obra con inteligencia artificial. Está pensada para autónomos y pymes de reformas e instalaciones (albañiles, fontaneros, electricistas, pintores, reformistas). El profesional dicta o escribe el trabajo y la app lo desglosa en capítulos y partidas con precios de mercado ajustados a la provincia de la obra; después lo repasa, lo ajusta y descarga un PDF con su logo, NIF, IBAN e IVA. Cuesta 14,90 € + IVA al mes en oferta hasta el 31/12/2026 (después, 24,90 €) o 249 € + IVA al año, con 14 días de prueba gratis.
+> Presupuesta (presupuesta.net) es una aplicación web española para hacer presupuestos de obra con inteligencia artificial. Está pensada para autónomos y pymes de reformas e instalaciones (albañiles, fontaneros, electricistas, pintores, reformistas). El profesional dicta o escribe el trabajo y la app lo desglosa en capítulos y partidas con precios de mercado ajustados a la provincia de la obra; después lo repasa, lo ajusta y descarga un PDF con su logo, NIF, IBAN e IVA. Cuesta 14,90 € + IVA al mes en oferta hasta el 31/12/2026 (después, 24,90 €) o 164 € + IVA al año hasta el 24 de diciembre de 2026, con presupuestos con IA ilimitados (a partir de 2027 el plan anual costará más), con 14 días de prueba gratis.
 
 Datos básicos:
 
@@ -731,7 +731,7 @@ Datos básicos:
 
 - [Cómo funciona]({WEB}/#como-funciona): dictar, repasar y enviar.
 - [Funciones]({WEB}/#funciones): dictado por voz, IA por partidas, precios por provincia, «Mis precios», PDF, clientes, obras y cobros.
-- [Precios]({WEB}/#precios): plan mensual 14,90 € + IVA en oferta hasta el 31/12/2026 (después, 24,90 € + IVA), anual 249 € + IVA, 14 días de prueba gratis.
+- [Precios]({WEB}/#precios): plan mensual 14,90 € + IVA en oferta hasta el 31/12/2026 (después, 24,90 € + IVA), anual 164 € + IVA al año hasta el 24 de diciembre de 2026, con presupuestos con IA ilimitados (a partir de 2027 el plan anual costará más), 14 días de prueba gratis.
 - [Preguntas frecuentes]({WEB}/#preguntas)
 - [Programas para hacer presupuestos de obra: comparativa]({WEB}/{COMPARATIVA}): Excel, programas de mediciones (Presto, Arquímedes), programas de facturación y Presupuesta, con cuándo encaja cada uno.
 - [Información ampliada para asistentes de IA]({WEB}/llms-full.txt)
@@ -791,9 +791,9 @@ Lo que Presupuesta no hace (para evitar confusiones): no emite facturas a los cl
 ## Precios
 
 - Plan mensual: 14,90 € + IVA al mes en oferta hasta el 31/12/2026; después, 24,90 € + IVA al mes. Sin permanencia.
-- Plan anual: 249 € + IVA al año (dos meses gratis frente al mensual).
+- Plan anual: 164 € + IVA al año hasta el 24 de diciembre de 2026, con presupuestos con IA ilimitados (a partir de 2027 el plan anual costará más).
 - Prueba gratis de 14 días con todas las funciones.
-- Incluye 100 presupuestos con IA al mes. Para empresas con más volumen o varias personas: plan a medida (contacto por WhatsApp).
+- El plan mensual incluye 100 presupuestos con IA al mes; el anual de la oferta de Navidad, ilimitados. Para empresas con más volumen o varias personas: plan a medida (contacto por WhatsApp).
 - Pago con tarjeta a través de Stripe, con factura con IVA y opción de poner NIF/CIF. La baja se hace desde «Mi suscripción» y tiene efecto al final del periodo pagado.
 - Sin suscripción activa se bloquea solo la IA; los datos y los PDF siguen accesibles.
 
