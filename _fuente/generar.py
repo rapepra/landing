@@ -162,6 +162,7 @@ def pie(base: str) -> str:
         <ul>
           <li><a href="{wa("Hola, tengo una duda sobre Presupuesta")}" target="_blank" rel="noopener" data-evento="whatsapp">WhatsApp {WHATSAPP_VISIBLE}</a></li>
           <li><a href="mailto:{EMAIL}">{EMAIL}</a></li>
+          <li><a href="https://www.instagram.com/presupuesta.app/" target="_blank" rel="noopener me">Instagram</a> · <a href="https://www.facebook.com/presupuesta.app" target="_blank" rel="noopener me">Facebook</a> · <a href="https://www.tiktok.com/@presupuesta.app1" target="_blank" rel="noopener me">TikTok</a></li>
           <li><a href="/sobre-nosotros.html">Sobre nosotros</a></li>
           <li><a href="/contacto.html">Contacto</a></li>
           <li><a href="{base}aviso-legal.html">Aviso legal</a></li>
@@ -724,6 +725,7 @@ Datos básicos:
 - App (registro y acceso): {APP} · registro: {REGISTRO}
 - Hecha en Ermua (Bizkaia, España) por {FUNDADOR['nombre']}, de Presupuesta Estudios ({ESTUDIOS})
 - Contacto: WhatsApp +34 {WHATSAPP_VISIBLE} · {EMAIL}
+- Redes: Instagram https://www.instagram.com/presupuesta.app/ · Facebook https://www.facebook.com/presupuesta.app · TikTok https://www.tiktok.com/@presupuesta.app1
 - Idioma y mercado: español, España
 - Funciona en el navegador (móvil, tablet u ordenador); no hay que instalar nada
 

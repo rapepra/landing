@@ -16,7 +16,11 @@ TITULAR = {
 # Perfiles públicos de Presupuesta (LinkedIn, Instagram, YouTube, ficha de Google, Capterra…).
 # Pon las URL completas y vuelve a generar: van al schema (sameAs) y ayudan a que Google y las IAs
 # reconozcan la marca como una entidad. Ejemplo: ["https://www.linkedin.com/company/presupuesta"]
-REDES: list[str] = []
+REDES: list[str] = [
+    "https://www.instagram.com/presupuesta.app/",
+    "https://www.facebook.com/presupuesta.app",
+    "https://www.tiktok.com/@presupuesta.app1",
+]
 
 # Anuncios y medición. Se cargan SOLO si el visitante acepta las cookies (modo de consentimiento básico).
 # google_tag: uno o varios ID separados por espacios, p. ej. "G-XXXXXXX AW-123456789".
