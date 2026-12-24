@@ -6,12 +6,13 @@
       <div>
         <p class="etiqueta-hero">Presupuestos de obra con IA · para reformas e instalaciones</p>
         <h1>Dilo en voz alta. <span>Tu presupuesto, listo en un minuto.</span></h1>
-        <p class="entradilla">Cuenta el trabajo con el móvil y Presupuesta lo desglosa en partidas con precios de tu provincia. Lo repasas y le mandas al cliente un PDF con tu logo.</p>
+        <p class="entradilla">Cuenta el trabajo con el móvil y Presupuesta lo desglosa en partidas con precios de tu provincia. Lo repasas y le mandas al cliente un PDF con tu logo, también en su idioma: 12 disponibles.</p>
         <div class="hero-ctas">
           <a href="{{REGISTRO}}" class="btn btn-principal btn-grande">Probar 14 días gratis {{I_FLECHA}}</a>
           <a href="#como-funciona" class="btn btn-secundario btn-grande">Cómo funciona</a>
         </div>
-        <p class="microcopy">Oferta: 14,90 € + IVA/mes hasta fin de año · Sin permanencia · Sin instalar nada</p>
+        <p class="microcopy">Oferta: 14,90 € + IVA/mes el primer año · Sin permanencia · Sin instalar nada</p>
+        {{RESENAS_MINI}}
       </div>
 
       <div>
@@ -136,6 +137,7 @@
         <div class="funcion"><h3>Aprende tus precios <span class="chip chip-tu">TU</span></h3><p>Cada precio que corriges se guarda en «Mis precios» y se usa en el siguiente presupuesto.</p></div>
         <div class="funcion"><h3>Pídeselo a la IA</h3><p>«Añade un extractor», «baja un 5 % los precios». Editas el presupuesto con palabras, sin buscar la fila.</p></div>
         <div class="funcion"><h3>Importa tus PDF antiguos</h3><p>Sube presupuestos que ya hiciste y Presupuesta carga sus partidas y precios. Empiezas con tus tarifas.</p></div>
+        <div class="funcion"><h3>Tradúcelo al idioma del cliente</h3><p>Con un botón, el presupuesto terminado en catalán, valenciano, gallego, euskera, inglés, alemán, francés, italiano, portugués, neerlandés, polaco o rumano: el PDF y el mensaje de WhatsApp. <a href="presupuesto-obra-en-otro-idioma.html">Ver cómo funciona</a></p></div>
         <div class="funcion"><h3>PDF profesional</h3><p>Tu logo y tu color, NIF, numeración, validez, IVA desglosado, forma de pago, IBAN y espacio para el conforme.</p></div>
       </div>
     </div>
@@ -147,7 +149,7 @@
       <div>
         <span class="antetitulo">03 — Panel</span>
         <h2 class="titulo-seccion" id="t-panel">Sabes siempre <em>lo que te deben.</em></h2>
-        <p class="entradilla">Al abrir la app ves lo cobrado, lo pendiente y a quién tienes que llamar hoy.</p>
+        <p class="entradilla">Al entrar en Presupuesta ves lo cobrado, lo pendiente y a quién tienes que llamar hoy.</p>
       </div>
       <div class="panel-maqueta" aria-hidden="true">
         <div class="panel-numeros">
@@ -157,7 +159,7 @@
           <div class="panel-numero destacado"><span>Te deben</span><b>3.440 €</b><small>de 3 obras</small></div>
         </div>
         <div class="para-hoy">
-          <h4>Para hoy</h4>
+          <h3 class="para-hoy-t">Para hoy</h3>
           <div class="aviso-fila"><span class="aviso-icono" style="background:var(--pend-bg);color:var(--pend-ink)">{{I_ARENA}}</span><div><strong>Ana Ruiz · Cocina</strong><small>Sin respuesta desde hace 6 días · 4.120,00 €</small></div><span class="mini-btn">Llamar</span></div>
           <div class="aviso-fila"><span class="aviso-icono" style="background:var(--pend-bg);color:var(--pend-ink)">{{I_RELOJ}}</span><div><strong>Jon Etxeberria · Baño</strong><small>Caduca mañana · 3.860,00 €</small></div><span class="mini-btn">Llamar</span></div>
           <div class="aviso-fila"><span class="aviso-icono" style="background:var(--brand-soft);color:var(--brand)">{{I_CARTERA}}</span><div><strong>Marta Gil · Pintura</strong><small>Pendiente de cobro: 1.520,00 €</small></div><span class="mini-btn">Apuntar cobro</span></div>
@@ -180,6 +182,8 @@
     </div>
   </section>
 
+  {{RESENAS}}
+
   <!-- ============ PRECIOS ============ -->
   <section class="seccion" id="precios" aria-labelledby="t-precios">
     <div class="contenedor">
@@ -192,22 +196,22 @@
           <p class="entradilla">Un solo plan con todo incluido. Pruébalo 14 días gratis y decide después.</p>
           <div class="selector-plan" role="group" aria-label="Forma de pago">
             <button type="button" data-plan="mensual" aria-pressed="true">Mensual</button>
-            <button type="button" data-plan="anual" aria-pressed="false">Anual <small>Oferta de Navidad</small></button>
+            <button type="button" data-plan="anual" aria-pressed="false">Anual <small>Ahorra más</small></button>
           </div>
         </div>
       </div>
       <div class="precios">
         <div class="plan plan-principal">
-          <h3>Presupuesta <span class="plan-sello">Oferta hasta fin de año</span></h3>
+          <h3>Presupuesta <span class="plan-sello">Oferta hasta el 31 de enero</span></h3>
           <p class="plan-desc">Para autónomos y pymes de reformas e instalaciones</p>
-          <div class="plan-precio"><s class="plan-antes" data-precio-mensual="24,90 €" data-precio-anual="249 €">24,90 €</s><b data-precio-mensual="14,90 €" data-precio-anual="164 €">14,90 €</b><span data-precio-mensual="+ IVA al mes" data-precio-anual="+ IVA al año">+ IVA al mes</span></div>
-          <p class="plan-nota" data-precio-mensual="Precio de oferta hasta el 31 de diciembre de 2026; después, 24,90 € + IVA al mes. Sin permanencia." data-precio-anual="Oferta de Navidad: solo para altas hasta el 24 de diciembre de 2026. Equivale a 13,67 € al mes, con presupuestos ilimitados. En 2027 el plan anual subirá de precio.">Precio de oferta hasta el 31 de diciembre de 2026; después, 24,90 € + IVA al mes. Sin permanencia.</p>
+          <div class="plan-precio"><s class="plan-antes" data-precio-mensual="24,90 €" data-precio-anual="249 €">24,90 €</s><b data-precio-mensual="14,90 €" data-precio-anual="164 €">14,90 €</b><span data-precio-mensual="+ IVA al mes" data-precio-anual="+ IVA el primer año">+ IVA al mes</span></div>
+          <p class="plan-nota" data-precio-mensual="Los 12 primeros meses, para altas hasta el 31 de enero de 2027; después, 24,90 € + IVA al mes. Sin permanencia." data-precio-anual="El primer año, para altas hasta el 31 de enero de 2027; después, 249 € + IVA al año. Equivale a 13,67 € al mes.">Los 12 primeros meses, para altas hasta el 31 de enero de 2027; después, 24,90 € + IVA al mes. Sin permanencia.</p>
           <ul>
-            <li data-precio-mensual="Presupuestos con IA por voz o texto (100 al mes)" data-precio-anual="Presupuestos con IA por voz o texto, ilimitados">Presupuestos con IA por voz o texto (100 al mes)</li>
+            <li>Presupuestos con IA por voz o texto, ilimitados (uso normal)</li>
             <li>Precios ajustados a tu provincia y «Mis precios»</li>
             <li>Importa tus presupuestos antiguos en PDF</li>
-            <li>PDF con tu logo, NIF, IBAN e IVA, sin límite</li>
-            <li>Clientes, obras y panel de cobros</li>
+            <li>PDF con tu logo, NIF, IBAN e IVA, y en 12 idiomas</li>
+            <li>Clientes, cobros y borrador de factura para tu gestoría</li>
             <li>Soporte por WhatsApp con una persona</li>
           </ul>
           <a href="{{REGISTRO}}" class="btn btn-principal btn-grande">Empezar mis 14 días gratis</a>
@@ -257,6 +261,7 @@
         <div>
           <span class="antetitulo">07 — Preguntas</span>
           <h2 class="titulo-seccion" id="t-preguntas">Lo que nos suelen <em>preguntar.</em></h2>
+          {{FECHA_ACTUALIZADO}}
         </div>
       </div>
       <div class="preguntas">{{PREGUNTAS}}</div>

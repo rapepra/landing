@@ -283,9 +283,9 @@ p { text-wrap: pretty; }
 .acciones-pdf .dl { background: var(--surface); border: 1.5px solid var(--line); }
 .acciones-pdf svg { width: 18px; height: 18px; }
 
-.demo-puntos { display: flex; justify-content: center; gap: 8px; margin-top: 18px; }
-.demo-puntos button { width: 10px; height: 10px; border-radius: 50%; border: 0; background: var(--line); padding: 0; transition: width .3s, background-color .3s; }
-.demo-puntos button.activo { width: 28px; border-radius: 99px; background: var(--brand); }
+.demo-puntos { display: flex; justify-content: center; gap: 0; margin-top: 11px; }
+.demo-puntos button { width: 24px; height: 24px; border-radius: 99px; border: 0; background: var(--line); background-clip: content-box; padding: 7px; transition: width .3s, background-color .3s; }
+.demo-puntos button.activo { width: 42px; background-color: var(--brand); }
 .demo-leyenda { text-align: center; color: var(--muted); font-size: 15px; margin-top: 10px; min-height: 24px; }
 
 
@@ -323,7 +323,7 @@ p { text-wrap: pretty; }
 .panel-numero.destacado { background: var(--brand); border-color: transparent; color: #fff; }
 .panel-numero.destacado span, .panel-numero.destacado small { color: rgba(255, 255, 255, .85); }
 .para-hoy { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 16px 18px; }
-.para-hoy h4 { font-size: 20px; margin-bottom: 8px; }
+.para-hoy-t { font-size: 20px; margin-bottom: 8px; }
 .aviso-fila { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-top: 1px solid var(--line-soft); }
 .aviso-fila:first-of-type { border-top: 0; }
 .aviso-icono { width: 40px; height: 40px; border-radius: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
@@ -608,3 +608,24 @@ p { text-wrap: pretty; }
 .tabla-comparativa .destacada, .tabla-comparativa thead th:last-child { background: var(--brand-tint); color: var(--ink); font-weight: 600; }
 .tabla-comparativa thead th:last-child { color: var(--brand); }
 @media (prefers-color-scheme: dark) { .tabla-comparativa thead th:last-child { color: #fdba74; } }
+.pie .redes { flex-direction: row; display: flex; gap: 14px; padding-top: 4px; }
+.pie .redes a { display: inline-flex; color: var(--muted); }
+.pie .redes a:hover { color: var(--brand); }
+.actualizado { color: var(--muted); font-size: 14px; margin: 8px 0 14px; }
+
+/* Reseñas de Google */
+.estrellas { color: #f59e0b; letter-spacing: 1px; }
+.resenas { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 18px; }
+.resena { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 12px; }
+.resena blockquote { font-size: 16.5px; line-height: 1.55; }
+.resena figcaption { color: var(--muted); font-size: 14.5px; margin-top: auto; }
+.resenas-mini { margin-top: 14px; font-size: 15px; color: var(--muted); }
+.resenas-mini a { color: inherit; }
+
+/* Naranja más claro para texto pequeño en modo oscuro (contraste AA) */
+@media (prefers-color-scheme: dark) {
+  .ejemplo-pie span, .selector-plan small, .plan-sello, .paso::before { color: #fb923c; }
+}
+.tabla-comparativa.tabla-vocabulario thead th:last-child { background: inherit; color: inherit; }
+.articulo-cuerpo .tarjeta :is(ul, ol):not([class]) { padding-left: 1.25em; }
+.articulo-cuerpo .tarjeta :is(ul, ol):not([class]) + p { margin-top: 12px; }

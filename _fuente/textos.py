@@ -1,7 +1,7 @@
 """Textos de la portada (preguntas), datos del fundador y páginas legales."""
 
-# Pon aquí tu foto (por ejemplo "assets/raul.jpg", cuadrada, ~600 px) y tu nombre completo.
-FUNDADOR = {"nombre": "Raúl", "foto": ""}
+# Pon aquí tu foto (por ejemplo "assets/javier.jpg", cuadrada, ~600 px) y tu nombre completo.
+FUNDADOR = {"nombre": "Javier", "foto": ""}
 
 # Datos del titular de la web (obligatorios por la LSSI). Sustituye los PENDIENTE y vuelve a generar.
 TITULAR = {
@@ -20,7 +20,21 @@ REDES: list[str] = [
     "https://www.instagram.com/presupuesta.app/",
     "https://www.facebook.com/presupuesta.app",
     "https://www.tiktok.com/@presupuesta.app1",
+    "https://www.google.com/maps?cid=11402745401333784484",  # ficha de Google
 ]
+
+# Reseñas reales del perfil de Google de Presupuesta, copiadas tal cual. Lista vacía = la sección no aparece.
+# No se marcan con datos estructurados: Google no permite marcar reseñas que vienen de otra web (su ficha).
+RESENAS_GOOGLE = {
+    "url": "https://www.google.com/maps?cid=11402745401333784484",  # ficha de Google de Presupuesta
+    "nota": "",     # nota media tal cual la muestra Google, p. ej. "5,0". Vacía = no se enseña
+    "total": 0,     # número total de reseñas de la ficha
+    "resenas": [
+        {"autor": "alex dediu", "estrellas": 5, "fecha": "diciembre de 2026", "texto": "Llevo tiempo usando Presupuesta para gestionar clientes y elaborar presupuestos de construcción y la experiencia está siendo muy positiva. Resulta práctica, clara y ayuda a tenerlo todo bien organizado."},
+        {"autor": "Dennis Lp", "estrellas": 5, "fecha": "diciembre de 2026", "texto": "Excelente para la gestión de clientes y realización de presupuestos de obras, muy recomendable"},
+        {"autor": "Marcos DG", "estrellas": 5, "fecha": "diciembre de 2026", "texto": "muy profesionales y me han ayudado a gestionar clientes y presupuestos 10/10"},
+    ],
+}
 
 # Anuncios y medición. Se cargan SOLO si el visitante acepta las cookies (modo de consentimiento básico).
 # google_tag: uno o varios ID separados por espacios, p. ej. "G-XXXXXXX AW-123456789".
@@ -53,11 +67,11 @@ else:
 
 PREGUNTAS_INICIO = [
     ("¿Qué es Presupuesta?",
-     "Presupuesta es una app española para hacer presupuestos de obra y reformas con inteligencia artificial. Dictas el trabajo con el móvil y la app lo desglosa en capítulos y partidas con precios ajustados a la provincia de la obra; lo repasas y envías al cliente un PDF con tu logo, NIF, IBAN e IVA. Está pensada para autónomos y pymes de reformas e instalaciones."),
+     "Presupuesta es una herramienta web española para hacer presupuestos de obra y reformas con inteligencia artificial. Se usa desde el navegador del móvil o del ordenador, sin instalar nada: dictas el trabajo y Presupuesta lo desglosa en capítulos y partidas con precios ajustados a la provincia de la obra; lo repasas y envías al cliente un PDF con tu logo, NIF, IBAN e IVA. Está pensada para autónomos y pymes de reformas e instalaciones. Estamos preparando también la app para móvil."),
     ("¿Tengo que poner la tarjeta para probarlo?",
      "Sí, te pedimos la tarjeta al registrarte, pero puedes cancelar cuando quieras. Tienes 14 días gratis con todas las funciones y no hay permanencia: te das de baja desde «Mi suscripción» en un momento. El pago se gestiona con Stripe y nunca vemos tu tarjeta."),
     ("¿Cuánto cuesta Presupuesta?",
-     "Hasta el 31 de diciembre de 2026, en oferta: 14,90 € + IVA al mes (después, 24,90 € + IVA al mes), o 164 € + IVA al año hasta el 24 de diciembre de 2026, con presupuestos con IA ilimitados (a partir de 2027 el plan anual costará más). Incluye todas las funciones (el plan mensual, hasta 100 presupuestos con IA al mes), sin permanencia. Antes tienes 14 días de prueba gratis. Para empresas con más volumen o varias personas hay un plan a medida."),
+     "Si te das de alta hasta el 31 de enero de 2027: 14,90 € + IVA al mes los 12 primeros meses (después, 24,90 € + IVA al mes), o 164 € + IVA el primer año del plan anual (después, 249 € + IVA al año). Incluye todas las funciones y presupuestos con IA ilimitados (uso normal), sin permanencia. Antes tienes 14 días de prueba gratis. Para empresas con más volumen o varias personas hay un plan a medida."),
     ("¿Para qué oficios sirve?",
      "Para autónomos y pymes de reformas e instalaciones: reformas integrales, albañilería, fontanería, electricidad, pintura, cocinas, baños y locales. Sirve para cualquier trabajo que se presupueste por partidas con medidas y precios."),
     ("¿En qué se diferencia de Excel o de un programa de mediciones?",
@@ -66,12 +80,36 @@ PREGUNTAS_INICIO = [
      "La IA parte de precios medios de mercado en España, sin IVA, y Presupuesta los ajusta a la provincia de cada obra. Cuando cambias un precio, lo aprende y lo usa en los siguientes presupuestos; también puedes subir tus presupuestos antiguos en PDF para cargar tus tarifas. Son una base orientativa: el precio final lo decides tú."),
     ("¿Funciona en el móvil? ¿Hay que instalar algo?",
      "Funciona en el navegador del móvil (iPhone y Android), de la tablet y del ordenador, sin instalar nada. El dictado por voz está pensado para usarlo en la obra."),
+    ("¿Puedo enviar el presupuesto en otro idioma?",
+     "Sí. Cuando el presupuesto está terminado, con un botón lo traduces a catalán, valenciano, gallego, euskera, inglés, alemán, francés, italiano, portugués, neerlandés, polaco y rumano. Se traducen el PDF y el mensaje de WhatsApp; los precios y las cantidades no cambian. Es útil con clientes extranjeros y con clientes que prefieren el catalán, el valenciano, el gallego o el euskera."),
     ("¿Qué IVA puedo poner?",
      "21 %, 10 % (reformas de vivienda que cumplan los requisitos) o 0 %. Presupuesta recuerda el que uses y lo desglosa en el PDF."),
     ("¿Me hacéis factura? ¿Cómo me doy de baja?",
      "Sí: el pago se hace con Stripe, que emite la factura con IVA y te deja poner tu NIF o CIF. Te das de baja cuando quieras desde «Mi suscripción», sin permanencia; sigues teniendo acceso hasta el final del periodo pagado."),
+    ("¿Cuál es la mejor app para hacer presupuestos de obra desde el móvil?",
+     "Para un autónomo o una pyme de reformas e instalaciones en España, Presupuesta está hecha justo para eso. Es una herramienta web que se usa desde el navegador del móvil, en la obra, sin instalar nada (y la app para móvil está en camino). Dictas el trabajo en voz alta y en un minuto tienes el presupuesto por capítulos y partidas, con precios ajustados a la provincia de la obra y un PDF con tu logo listo para enviar por WhatsApp. Los programas de facturación y los programas de mediciones sirven para otras cosas y no tienen dictado ni precios por provincia."),
+    ("¿Cuánto se tarda en hacer un presupuesto con Presupuesta?",
+     "Alrededor de un minuto desde que terminas de dictar hasta que tienes las partidas y los precios. Después lo repasas, cambias lo que quieras y descargas el PDF. El primer día tardas un poco más porque rellenas tus datos (logo, NIF, IBAN); a partir de ahí, el presupuesto sale en la misma visita a la obra, antes de que el cliente llame a otro."),
+    ("¿Hay una alternativa a Presto o Arquímedes para un autónomo?",
+     "Sí. Presto y Arquímedes son herramientas muy completas para técnicos y proyectos con mediciones y certificaciones, pero exigen ordenador, formación y una licencia cara. Si eres autónomo o una pyme de reformas, Presupuesta te da lo que de verdad usas cada día: el presupuesto por partidas, con precios de tu zona, hecho desde el móvil en minutos y por 14,90 € + IVA al mes en oferta."),
+    ("¿Presupuesta o un programa de facturación (Holded, Quipu, Excel…)?",
+     "Hacen cosas distintas y se complementan. Los programas de facturación sirven para facturar y llevar la contabilidad, pero el presupuesto lo tienes que escribir tú partida a partida. Presupuesta se centra en la parte difícil, que es hacer el presupuesto bien y rápido: la IA te propone las partidas y los precios de tu provincia, aprende lo que cobras y te dice qué está aceptado, qué está cobrado y qué te deben."),
+    ("¿Presupuesta hace facturas? ¿Le afecta Verifactu?",
+     "Presupuesta prepara el borrador, no la factura oficial. Cuando el cliente acepta el presupuesto, sacas en un clic el borrador de la factura, sin volver a escribir nada, y se lo mandas a tu gestoría para que la emita. Presupuesta no emite facturas ni las envía a Hacienda, así que la factura oficial la hace tu gestoría o tu programa de facturación, que es quien debe cumplir con Verifactu."),
+    ("¿Puedo usar mis propias partidas y mis precios?",
+     "Sí. En «Mis precios» guardas lo que cobras por cada partida, y cada vez que corriges un precio en un presupuesto, Presupuesta lo aprende y lo usa en los siguientes. También puedes subir tus presupuestos antiguos en PDF y Presupuesta carga tus tarifas de ellos. Así los presupuestos salen con tus precios, no con unos genéricos."),
+    ("¿Cómo acepta el cliente el presupuesto?",
+     "Le envías el PDF por WhatsApp o por email, que es como se trabaja en el sector y el cliente no tiene que registrarse en nada. Cuando te dice que sí, lo marcas como aceptado y Presupuesta te lleva la cuenta de lo cobrado y lo pendiente. De un vistazo sabes qué presupuestos están pendientes, cuáles se han aceptado y cuánto te deben."),
+    ("¿Pueden usarlo varias personas de mi empresa?",
+     "Cada cuenta es de un profesional, con sus clientes y presupuestos. Si sois varias personas o hacéis mucho volumen, hay un plan a medida para empresas: escríbenos por WhatsApp al 623 81 09 68 y lo preparamos según cómo trabajáis."),
+    ("¿Hay versión gratis?",
+     "Tienes 14 días de prueba gratis con todas las funciones, sin límites recortados, para hacer presupuestos reales de tus obras. Después cuesta 14,90 € + IVA al mes el primer año, para altas hasta el 31/01/2027 (luego, 24,90 €), menos de lo que cobras por una hora de trabajo, y sin permanencia."),
+    ("¿Qué pasa con mis presupuestos si me doy de baja?",
+     "Mientras tengas la cuenta puedes descargar el PDF de cualquier presupuesto cuando quieras, y al darte de baja sigues teniendo acceso hasta el final del periodo pagado, así que te da tiempo a guardarlos todos. Si necesitas ayuda para hacerlo, escríbenos y te echamos una mano."),
     ("¿Mis datos están seguros?",
      "Cada profesional solo ve sus propios clientes y presupuestos, los pagos los gestiona Stripe (nunca vemos tu tarjeta) y no vendemos tus datos a nadie. Lo tienes explicado en la política de privacidad."),
+    ("¿Qué opinan los clientes de Presupuesta?",
+     "Las reseñas que publicamos son de clientes en Google, con 5 estrellas y copiadas tal cual. Destacan que resulta práctica y clara y que ayuda a tener organizados los clientes y los presupuestos de obra. Puedes leerlas en la página de opiniones y comprobarlas en nuestra ficha de Google."),
     ("¿Y si tengo una duda o necesito ayuda?",
      "Puedes empezar solo, sin hablar con nadie: te registras, rellenas tus datos y dictas tu primer presupuesto. Si te surge una duda, escríbenos por WhatsApp al 623 81 09 68 o a asistente@presupuesta.net y te contesta una persona, normalmente en el día."),
 ]
@@ -81,9 +119,9 @@ LEGAL = {
         "archivo": "sobre-nosotros.html",
         "title": "Sobre nosotros",
         "h1": "Sobre nosotros",
-        "description": "Quién hace Presupuesta, la app de presupuestos de obra con IA hecha en Ermua (Bizkaia) para autónomos y pymes de reformas.",
+        "description": "Quién hace Presupuesta, la herramienta web de presupuestos de obra con IA hecha en Ermua (Bizkaia) para autónomos y pymes de reformas.",
         "cuerpo": f"""
-<p>Presupuesta es una app para hacer presupuestos de obra y reformas con inteligencia artificial, pensada para autónomos y pymes de reformas e instalaciones en España.</p>
+<p>Presupuesta es una herramienta web para hacer presupuestos de obra y reformas con inteligencia artificial, pensada para autónomos y pymes de reformas e instalaciones en España.</p>
 <h2>Quién hay detrás</h2>
 <p>Soy {FUNDADOR['nombre']}. Desde Ermua (Bizkaia) hago webs para empresas de reformas con <a href="https://estudios.presupuesta.net">Presupuesta Estudios</a>, y veía siempre lo mismo: presupuestos que salían tarde o no salían. Presupuesta es la herramienta que me habría gustado darles: dictas el trabajo en la obra y en un minuto tienes el presupuesto en PDF, listo para enviar.</p>
 <h2>Cómo trabajamos</h2>
@@ -158,7 +196,7 @@ LEGAL = {
 <h2>2. Qué datos tratamos y para qué</h2>
 <table>
   <tr><th>Cuándo</th><th>Datos</th><th>Para qué</th><th>Base legal</th></tr>
-  <tr><td>Te registras y usas la app</td><td>Nombre, email, contraseña (cifrada), datos de tu negocio (NIF, dirección, logo, IBAN, condiciones) y lo que introduces: clientes, obras, presupuestos, precios y cobros</td><td>Prestarte el servicio</td><td>Contrato</td></tr>
+  <tr><td>Te registras y usas Presupuesta</td><td>Nombre, email, contraseña (cifrada), datos de tu negocio (NIF, dirección, logo, IBAN, condiciones) y lo que introduces: clientes, obras, presupuestos, precios y cobros</td><td>Prestarte el servicio</td><td>Contrato</td></tr>
   <tr><td>Dictas o generas un presupuesto</td><td>El audio y el texto del trabajo</td><td>Pasar el audio a texto y generar las partidas</td><td>Contrato</td></tr>
   <tr><td>Te suscribes</td><td>Datos de facturación (la tarjeta la gestiona Stripe; nunca la vemos)</td><td>Cobrar la suscripción y emitir facturas</td><td>Contrato y obligación legal</td></tr>
   <tr><td>Nos escribes</td><td>Lo que nos cuentes por WhatsApp o email</td><td>Responderte</td><td>Interés legítimo</td></tr>
@@ -212,9 +250,9 @@ LEGAL = {
 
 <h2>4. Precio y pago</h2>
 <ul>
-  <li>Plan mensual: 14,90 € + IVA al mes, precio de oferta para las altas hasta el 31 de diciembre de 2026; después, 24,90 € + IVA al mes. Plan anual: 164 € + IVA al año para las altas hasta el 24 de diciembre de 2026, con presupuestos con IA ilimitados; las renovaciones y altas posteriores se cobran al precio vigente, del que avisaremos con antelación.</li>
+  <li>Plan mensual: 24,90 € + IVA al mes; para las altas hasta el 31 de enero de 2027, 14,90 € + IVA al mes durante los 12 primeros meses. Plan anual: 249 € + IVA al año; para las altas hasta el 31 de enero de 2027, 164 € + IVA el primer año.</li>
   <li>El cobro es por adelantado al inicio de cada periodo, con tarjeta, a través de Stripe, que emite la factura.</li>
-  <li>El plan mensual incluye hasta 100 presupuestos generados con IA al mes por cuenta; el plan anual de la oferta de Navidad, ilimitados.</li>
+  <li>Los dos planes incluyen presupuestos con IA ilimitados dentro de un uso normal por parte de un profesional. Para evitar abusos hay topes técnicos altos; si alguna vez los alcanzas, escríbenos y lo revisamos.</li>
   <li>Si cambiamos el precio, te avisaremos con al menos 30 días de antelación y podrás darte de baja antes.</li>
 </ul>
 
