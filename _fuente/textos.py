@@ -1,7 +1,8 @@
 """Textos de la portada (preguntas), datos del fundador y páginas legales."""
 
 # Pon aquí tu foto (por ejemplo "assets/javier.jpg", cuadrada, ~600 px) y tu nombre completo.
-FUNDADOR = {"nombre": "Javier", "foto": ""}
+FUNDADOR = {"nombre": "Javier", "completo": "Javier Merlín Benito", "linkedin": "https://www.linkedin.com/in/javiermerlinbenito/", "foto": ""}
+DESDE, PROFESIONALES = "2025", "más de 100"
 
 # Datos del titular de la web (obligatorios por la LSSI). Sustituye los PENDIENTE y vuelve a generar.
 TITULAR = {
@@ -113,7 +114,7 @@ PREGUNTAS_INICIO = [
     ("¿Qué opinan los clientes de Presupuesta?",
      "Las reseñas que publicamos son de clientes en Google, con 5 estrellas y copiadas tal cual. Destacan que resulta práctica y clara y que ayuda a tener organizados los clientes y los presupuestos de obra. Puedes leerlas en la página de opiniones y comprobarlas en nuestra ficha de Google."),
     ("¿Y si tengo una duda o necesito ayuda?",
-     "Puedes empezar solo, sin hablar con nadie: te registras, rellenas tus datos y dictas tu primer presupuesto. Si te surge una duda, escríbenos por WhatsApp al 623 81 09 68 o a asistente@presupuesta.net y te contesta una persona, normalmente en el día."),
+     "Puedes empezar solo, sin hablar con nadie: te registras, rellenas tus datos y dictas tu primer presupuesto. Si te surge una duda, escríbenos por WhatsApp al 623 81 09 68, con atención las 24 horas, o a asistente@presupuesta.net. Te contesta una persona."),
 ]
 
 LEGAL = {
@@ -125,10 +126,12 @@ LEGAL = {
         "cuerpo": f"""
 <p>Presupuesta es una herramienta web para hacer presupuestos de obra y reformas con inteligencia artificial, pensada para autónomos y pymes de reformas e instalaciones en España.</p>
 <h2>Quién hay detrás</h2>
-<p>Soy {FUNDADOR['nombre']}. Desde Ermua (Bizkaia) hago webs para empresas de reformas con <a href="https://estudios.presupuesta.net">Presupuesta Estudios</a>, y veía siempre lo mismo: presupuestos que salían tarde o no salían. Presupuesta es la herramienta que me habría gustado darles: dictas el trabajo en la obra y en un minuto tienes el presupuesto en PDF, listo para enviar.</p>
+<p>Soy {FUNDADOR['nombre']} (<a href="{FUNDADOR['linkedin']}" target="_blank" rel="noopener me">{FUNDADOR['completo']} en LinkedIn</a>). Desde Ermua (Bizkaia) hago webs para empresas de reformas con <a href="https://estudios.presupuesta.net">Presupuesta Estudios</a>, y veía siempre lo mismo: presupuestos que salían tarde o no salían. Presupuesta es la herramienta que me habría gustado darles: dictas el trabajo en la obra y en un minuto tienes el presupuesto en PDF, listo para enviar.</p>
+<h2>Presupuesta en cifras</h2>
+<p>Presupuesta existe desde {DESDE} y ya ha ayudado a {PROFESIONALES} profesionales a hacer sus presupuestos.</p>
 <h2>Cómo trabajamos</h2>
 <ul>
-  <li>Soporte por WhatsApp con una persona, no con un bot.</li>
+  <li>Atención por WhatsApp las 24 horas con una persona, no con un bot.</li>
   <li>Sin permanencia: te das de baja cuando quieras.</li>
   <li>Tus datos son tuyos: no los vendemos y los pagos los gestiona Stripe.</li>
 </ul>
@@ -139,11 +142,12 @@ LEGAL = {
         "archivo": "contacto.html",
         "title": "Contacto",
         "h1": "Contacto",
-        "description": "Contacta con Presupuesta por WhatsApp, teléfono o email. Te responde una persona.",
+        "description": "Contacta con Presupuesta por WhatsApp (atención 24 h), teléfono o email. Te responde una persona.",
         "cuerpo": f"""
 <p>¿Tienes una duda sobre Presupuesta, quieres una demo o necesitas ayuda con tu cuenta? Escríbenos y te responde una persona.</p>
 <ul>
-  <li><strong>WhatsApp y teléfono:</strong> <a href="https://wa.me/34623810968" target="_blank" rel="noopener" data-evento="whatsapp">{TITULAR['telefono']}</a></li>
+  <li><strong>WhatsApp, atención 24 h:</strong> <a href="https://wa.me/34623810968" target="_blank" rel="noopener" data-evento="whatsapp">{TITULAR['telefono']}</a></li>
+  <li><strong>Teléfono:</strong> <a href="tel:+34623810968">{TITULAR['telefono']}</a></li>
   <li><strong>Email:</strong> <a href="mailto:{TITULAR['email']}">{TITULAR['email']}</a></li>
   <li><strong>Privacidad y datos:</strong> <a href="mailto:{TITULAR['email_privacidad']}">{TITULAR['email_privacidad']}</a></li>
   <li><strong>Dónde estamos:</strong> Ermua (Bizkaia), España</li>
