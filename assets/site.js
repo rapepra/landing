@@ -109,7 +109,7 @@
     if (barra) barra.classList.toggle("visible", y > 520);
   }
   window.addEventListener("scroll", alDesplazar, { passive: true });
-  alDesplazar();
+  requestAnimationFrame(alDesplazar);
 
   /* ---------- Aparición suave de secciones ---------- */
   var revelar = document.querySelectorAll(".revelar");

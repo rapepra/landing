@@ -165,7 +165,7 @@ def pie(base: str) -> str:
         <p>Presupuestos de obra con IA para autónomos y pymes de reformas e instalaciones. Hecho en Ermua (Bizkaia) por <a href="{ESTUDIOS}">Presupuesta Estudios</a>.</p>
       </div>
       <div>
-        <h4>Producto</h4>
+        <h3>Producto</h3>
         <ul>
           <li><a href="{base}#como-funciona">Cómo funciona</a></li>
           <li><a href="{base}#funciones">Funciones</a></li>
@@ -182,11 +182,11 @@ def pie(base: str) -> str:
         </ul>
       </div>
       <div>
-        <h4>Ejemplos</h4>
+        <h3>Ejemplos</h3>
         <ul>{ej}<li><a href="{base}ejemplos/">Ver todos los ejemplos</a></li></ul>
       </div>
       <div>
-        <h4>Contacto y legal</h4>
+        <h3>Contacto y legal</h3>
         <ul>
           <li><a href="{wa("Hola, tengo una duda sobre Presupuesta")}" target="_blank" rel="noopener" data-evento="whatsapp">WhatsApp {WHATSAPP_VISIBLE}</a></li>
           <li><a href="mailto:{EMAIL}">{EMAIL}</a></li>
@@ -302,8 +302,8 @@ def resenas_mini():
     r = RESENAS_GOOGLE
     if not r["resenas"] or any(x["estrellas"] != 5 for x in r["resenas"]):
         return ""
-    texto = f'<b>{e(r["nota"])}</b> · {r["total"]} reseñas en Google' if r["nota"] and r["total"] else "Clientes con 5 estrellas en Google"
-    return f'<p class="resenas-mini"><a href="{OPINIONES}"><span class="estrellas" aria-hidden="true">★★★★★</span> {texto}</a></p>'
+    texto = f'<b>{e(r["nota"])}</b> · {r["total"]} reseñas en Google' if r["nota"] and r["total"] else "<b>Nuestros usuarios nos dan 5 estrellas en Google</b>"
+    return f'<p class="resenas-mini"><a href="{e(r["url"])}" target="_blank" rel="noopener"><span class="estrellas" aria-hidden="true">★★★★★</span> {texto} · Ver reseñas</a></p>'
 
 
 def resenas_tarjetas():
@@ -321,7 +321,7 @@ def resenas_seccion():
     ver = f'<p style="margin-top:24px"><a class="btn btn-secundario" href="{e(r["url"])}" target="_blank" rel="noopener">Ver todas en Google</a> <a class="btn btn-secundario" href="{OPINIONES}">Opiniones de Presupuesta</a></p>' if r["url"] else ""
     return f"""<section class="seccion" id="opiniones" aria-labelledby="t-opiniones">
     <div class="contenedor">
-      <div class="cabecera-seccion"><div><span class="antetitulo">Opiniones</span><h2 class="titulo-seccion" id="t-opiniones">Lo que dicen <em>de Presupuesta.</em></h2></div>{resumen}</div>
+      <div class="cabecera-seccion"><div><span class="antetitulo">Opiniones</span><h2 class="titulo-seccion" id="t-opiniones">«Práctica, clara» <em>y 5 estrellas en Google.</em></h2></div><p class="entradilla">Trabajamos para que sea la herramienta de presupuestos más fácil de usar: hablas, repasas y envías. Estas reseñas son de clientes y puedes comprobarlas en Google.</p>{resumen}</div>
       <div class="resenas">{tarjetas}</div>{ver}
     </div>
   </section>"""
@@ -441,9 +441,9 @@ def pagina_ejemplo(x):
             <div class="pdf-emisor"><span class="pdf-logo" style="display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800">{e(emp['iniciales'])}</span><div><strong>{e(emp['nombre'])}</strong><small>{e(emp['datos'])}<br>{e(emp['contacto'])}</small></div></div>
             <div class="pdf-num"><small>PRESUPUESTO</small><b>{e(x['numero'])}</b><small>Fecha {fecha} · Válido hasta {validez}</small></div>
           </div>
-          <h4>Cliente y obra</h4>
+          <h3>Cliente y obra</h3>
           <p>{e(x['cliente'])} · {e(x['obra'])}</p>
-          <h4>Resumen por capítulos</h4>
+          <h3>Resumen por capítulos</h3>
           {resumen_caps}
           <div class="pdf-lin"><span>Base imponible</span><span>{euros(bimp)}</span></div>
           <div class="pdf-lin"><span>IVA {x['iva']} %</span><span>{euros(iva)}</span></div>
