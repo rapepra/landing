@@ -1,0 +1,974 @@
+{
+ "ca": {
+  "documento": "Pressupost",
+  "cabecera": "PRESSUPOST",
+  "numero": "Núm.",
+  "fecha": "Data",
+  "validoHasta": "Vàlid fins al",
+  "cliente": "CLIENT",
+  "obra": "OBRA",
+  "obraPorDefecto": "Obra",
+  "descripcion": "DESCRIPCIÓ",
+  "ud": "UT.",
+  "cant": "QUANT.",
+  "precio": "PREU",
+  "importe": "IMPORT",
+  "continuacion": "Pressupost núm. {n} (continuació)",
+  "totalCapitulo": "Total {capitulo}",
+  "totalCorto": "Total",
+  "subtotal": "Subtotal",
+  "beneficio": "Benefici industrial {pct} %",
+  "descuentoPct": "Descompte {pct} %",
+  "descuento": "Descompte",
+  "baseImponible": "Base imposable",
+  "lineaImpuesto": "{impuesto} {pct} %",
+  "total": "TOTAL",
+  "observaciones": "OBSERVACIONS",
+  "formaPago": "FORMA DE PAGAMENT",
+  "condiciones": "CONDICIONS",
+  "conforme": "CONFORMITAT DEL CLIENT",
+  "firmaFecha": "Signatura i data",
+  "anexo": "ANNEX FOTOGRÀFIC",
+  "foto": "Foto {n}",
+  "pie": "Pressupost núm. {n}",
+  "pagina": "Pàgina {i} de {n}",
+  "impuesto": "IVA",
+  "whatsapp": "Bon dia{nombre}, li envio el pressupost{titulo}: {total} ({impuesto} inclòs). Per a qualsevol dubte, quedo a la seva disposició.",
+  "whatsappTitulo": " de «{titulo}»",
+  "unidades": {
+   "ud": "u.",
+   "m²": "m²",
+   "ml": "ml",
+   "m³": "m³",
+   "h": "h",
+   "kg": "kg",
+   "l": "l",
+   "PA": "PA"
+  },
+  "_muestras": [
+   [
+    480,
+    "480,00 €",
+    "480"
+   ],
+   [
+    1200.5,
+    "1.200,50 €",
+    "1.200,5"
+   ],
+   [
+    612,
+    "612,00 €",
+    "612"
+   ],
+   [
+    2.4,
+    "2,40 €",
+    "2,4"
+   ],
+   [
+    12345.67,
+    "12.345,67 €",
+    "12.345,67"
+   ],
+   [
+    1008,
+    "1.008,00 €",
+    "1.008"
+   ]
+  ],
+  "_fecha": "25 de desembre del 2026",
+  "_fecha30": "24 de gener del 2027"
+ },
+ "ca-valencia": {
+  "documento": "Pressupost",
+  "cabecera": "PRESSUPOST",
+  "numero": "Núm.",
+  "fecha": "Data",
+  "validoHasta": "Vàlid fins al",
+  "cliente": "CLIENT",
+  "obra": "OBRA",
+  "obraPorDefecto": "Obra",
+  "descripcion": "DESCRIPCIÓ",
+  "ud": "UT.",
+  "cant": "QUANT.",
+  "precio": "PREU",
+  "importe": "IMPORT",
+  "continuacion": "Pressupost núm. {n} (continuació)",
+  "totalCapitulo": "Total {capitulo}",
+  "totalCorto": "Total",
+  "subtotal": "Subtotal",
+  "beneficio": "Benefici industrial {pct} %",
+  "descuentoPct": "Descompte {pct} %",
+  "descuento": "Descompte",
+  "baseImponible": "Base imposable",
+  "lineaImpuesto": "{impuesto} {pct} %",
+  "total": "TOTAL",
+  "observaciones": "OBSERVACIONS",
+  "formaPago": "FORMA DE PAGAMENT",
+  "condiciones": "CONDICIONS",
+  "conforme": "CONFORMITAT DEL CLIENT",
+  "firmaFecha": "Firma i data",
+  "anexo": "ANNEX FOTOGRÀFIC",
+  "foto": "Foto {n}",
+  "pie": "Pressupost núm. {n}",
+  "pagina": "Pàgina {i} de {n}",
+  "impuesto": "IVA",
+  "whatsapp": "Bon dia{nombre}, li envie el pressupost{titulo}: {total} ({impuesto} inclòs). Per a qualsevol dubte, quede a la seua disposició.",
+  "whatsappTitulo": " de «{titulo}»",
+  "unidades": {
+   "ud": "u.",
+   "m²": "m²",
+   "ml": "ml",
+   "m³": "m³",
+   "h": "h",
+   "kg": "kg",
+   "l": "l",
+   "PA": "PA"
+  },
+  "_muestras": [
+   [
+    480,
+    "480,00 €",
+    "480"
+   ],
+   [
+    1200.5,
+    "1.200,50 €",
+    "1.200,5"
+   ],
+   [
+    612,
+    "612,00 €",
+    "612"
+   ],
+   [
+    2.4,
+    "2,40 €",
+    "2,4"
+   ],
+   [
+    12345.67,
+    "12.345,67 €",
+    "12.345,67"
+   ],
+   [
+    1008,
+    "1.008,00 €",
+    "1.008"
+   ]
+  ],
+  "_fecha": "25 de desembre del 2026",
+  "_fecha30": "24 de gener del 2027"
+ },
+ "gl": {
+  "documento": "Orzamento",
+  "cabecera": "ORZAMENTO",
+  "numero": "N.º",
+  "fecha": "Data",
+  "validoHasta": "Válido ata",
+  "cliente": "CLIENTE",
+  "obra": "OBRA",
+  "obraPorDefecto": "Obra",
+  "descripcion": "DESCRICIÓN",
+  "ud": "UD.",
+  "cant": "CANT.",
+  "precio": "PREZO",
+  "importe": "IMPORTE",
+  "continuacion": "Orzamento n.º {n} (continuación)",
+  "totalCapitulo": "Total {capitulo}",
+  "totalCorto": "Total",
+  "subtotal": "Subtotal",
+  "beneficio": "Beneficio industrial {pct} %",
+  "descuentoPct": "Desconto {pct} %",
+  "descuento": "Desconto",
+  "baseImponible": "Base impoñible",
+  "lineaImpuesto": "{impuesto} {pct} %",
+  "total": "TOTAL",
+  "observaciones": "OBSERVACIÓNS",
+  "formaPago": "FORMA DE PAGAMENTO",
+  "condiciones": "CONDICIÓNS",
+  "conforme": "CONFORMIDADE DO CLIENTE",
+  "firmaFecha": "Sinatura e data",
+  "anexo": "ANEXO FOTOGRÁFICO",
+  "foto": "Foto {n}",
+  "pie": "Orzamento n.º {n}",
+  "pagina": "Páxina {i} de {n}",
+  "impuesto": "IVE",
+  "whatsapp": "Bos días{nombre}, envíolle o orzamento{titulo}: {total} ({impuesto} incluído). Para calquera dúbida, quedo á súa disposición.",
+  "whatsappTitulo": " de «{titulo}»",
+  "unidades": {
+   "ud": "ud",
+   "m²": "m²",
+   "ml": "ml",
+   "m³": "m³",
+   "h": "h",
+   "kg": "kg",
+   "l": "l",
+   "PA": "PA"
+  },
+  "_muestras": [
+   [
+    480,
+    "480,00 €",
+    "480"
+   ],
+   [
+    1200.5,
+    "1.200,50 €",
+    "1.200,5"
+   ],
+   [
+    612,
+    "612,00 €",
+    "612"
+   ],
+   [
+    2.4,
+    "2,40 €",
+    "2,4"
+   ],
+   [
+    12345.67,
+    "12.345,67 €",
+    "12.345,67"
+   ],
+   [
+    1008,
+    "1.008,00 €",
+    "1.008"
+   ]
+  ],
+  "_fecha": "25 de decembro de 2026",
+  "_fecha30": "24 de xaneiro de 2027"
+ },
+ "eu": {
+  "documento": "Aurrekontua",
+  "cabecera": "AURREKONTUA",
+  "numero": "Zk.",
+  "fecha": "Data",
+  "validoHasta": "Iraungitze-data",
+  "cliente": "BEZEROA",
+  "obra": "OBRA",
+  "obraPorDefecto": "Obra",
+  "descripcion": "DESKRIBAPENA",
+  "ud": "UNIT.",
+  "cant": "KOP.",
+  "precio": "PREZIOA",
+  "importe": "ZENBATEKOA",
+  "continuacion": "{n} zk. aurrekontua (jarraipena)",
+  "totalCapitulo": "{capitulo}: guztira",
+  "totalCorto": "Guztira",
+  "subtotal": "Azpitotala",
+  "beneficio": "Industria-mozkina % {pct}",
+  "descuentoPct": "Deskontua % {pct}",
+  "descuento": "Deskontua",
+  "baseImponible": "Zerga-oinarria",
+  "lineaImpuesto": "{impuesto} % {pct}",
+  "total": "GUZTIRA",
+  "observaciones": "OHARRAK",
+  "formaPago": "ORDAINTZEKO MODUA",
+  "condiciones": "BALDINTZAK",
+  "conforme": "BEZEROAREN ADOSTASUNA",
+  "firmaFecha": "Sinadura eta data",
+  "anexo": "ARGAZKI-ERANSKINA",
+  "foto": "{n}. argazkia",
+  "pie": "{n} zk. aurrekontua",
+  "pagina": "{i}/{n} orrialdea",
+  "impuesto": "BEZ",
+  "whatsapp": "Egun on{nombre}, aurrekontua bidaltzen dizut{titulo}: {total} ({impuesto} barne). Edozein zalantza izanez gero, zure esku nago.",
+  "whatsappTitulo": " («{titulo}»)",
+  "unidades": {
+   "ud": "unit.",
+   "m²": "m²",
+   "ml": "m lin.",
+   "m³": "m³",
+   "h": "h",
+   "kg": "kg",
+   "l": "l",
+   "PA": "PA"
+  },
+  "_muestras": [
+   [
+    480,
+    "480,00 €",
+    "480"
+   ],
+   [
+    1200.5,
+    "1.200,50 €",
+    "1.200,5"
+   ],
+   [
+    612,
+    "612,00 €",
+    "612"
+   ],
+   [
+    2.4,
+    "2,40 €",
+    "2,4"
+   ],
+   [
+    12345.67,
+    "12.345,67 €",
+    "12.345,67"
+   ],
+   [
+    1008,
+    "1.008,00 €",
+    "1.008"
+   ]
+  ],
+  "_fecha": "2026/12/25",
+  "_fecha30": "2027/01/24"
+ },
+ "en": {
+  "documento": "Quote",
+  "cabecera": "QUOTE",
+  "numero": "No.",
+  "fecha": "Date",
+  "validoHasta": "Valid until",
+  "cliente": "CLIENT",
+  "obra": "SITE",
+  "obraPorDefecto": "Site",
+  "descripcion": "DESCRIPTION",
+  "ud": "UNIT",
+  "cant": "QTY",
+  "precio": "PRICE",
+  "importe": "AMOUNT",
+  "continuacion": "Quote no. {n} (continued)",
+  "totalCapitulo": "Total {capitulo}",
+  "totalCorto": "Total",
+  "subtotal": "Subtotal",
+  "beneficio": "Overheads and profit {pct}%",
+  "descuentoPct": "Discount {pct}%",
+  "descuento": "Discount",
+  "baseImponible": "Taxable amount",
+  "lineaImpuesto": "{impuesto} {pct}%",
+  "total": "TOTAL",
+  "observaciones": "NOTES",
+  "formaPago": "PAYMENT TERMS",
+  "condiciones": "TERMS AND CONDITIONS",
+  "conforme": "CLIENT ACCEPTANCE",
+  "firmaFecha": "Signature and date",
+  "anexo": "PHOTO APPENDIX",
+  "foto": "Photo {n}",
+  "pie": "Quote no. {n}",
+  "pagina": "Page {i} of {n}",
+  "impuesto": "VAT",
+  "whatsapp": "Hello{nombre}, please find attached the quote{titulo}: {total} ({impuesto} included). Please do not hesitate to contact me if you have any questions.",
+  "whatsappTitulo": " for “{titulo}”",
+  "unidades": {
+   "ud": "unit",
+   "m²": "m²",
+   "ml": "lm",
+   "m³": "m³",
+   "h": "hr",
+   "kg": "kg",
+   "l": "l",
+   "PA": "lump sum"
+  },
+  "_muestras": [
+   [
+    480,
+    "€480.00",
+    "480"
+   ],
+   [
+    1200.5,
+    "€1,200.50",
+    "1,200.5"
+   ],
+   [
+    612,
+    "€612.00",
+    "612"
+   ],
+   [
+    2.4,
+    "€2.40",
+    "2.4"
+   ],
+   [
+    12345.67,
+    "€12,345.67",
+    "12,345.67"
+   ],
+   [
+    1008,
+    "€1,008.00",
+    "1,008"
+   ]
+  ],
+  "_fecha": "25 December 2026",
+  "_fecha30": "24 January 2027"
+ },
+ "de": {
+  "documento": "Angebot",
+  "cabecera": "ANGEBOT",
+  "numero": "Nr.",
+  "fecha": "Datum",
+  "validoHasta": "Gültig bis",
+  "cliente": "KUNDE",
+  "obra": "BAUSTELLE",
+  "obraPorDefecto": "Baustelle",
+  "descripcion": "BESCHREIBUNG",
+  "ud": "EINH.",
+  "cant": "MENGE",
+  "precio": "PREIS",
+  "importe": "BETRAG",
+  "continuacion": "Angebot Nr. {n} (Fortsetzung)",
+  "totalCapitulo": "Summe {capitulo}",
+  "totalCorto": "Summe",
+  "subtotal": "Zwischensumme",
+  "beneficio": "Gewinnzuschlag {pct} %",
+  "descuentoPct": "Rabatt {pct} %",
+  "descuento": "Rabatt",
+  "baseImponible": "Nettobetrag",
+  "lineaImpuesto": "{impuesto} {pct} %",
+  "total": "GESAMT",
+  "observaciones": "ANMERKUNGEN",
+  "formaPago": "ZAHLUNGSBEDINGUNGEN",
+  "condiciones": "BEDINGUNGEN",
+  "conforme": "AUFTRAGSBESTÄTIGUNG DES KUNDEN",
+  "firmaFecha": "Unterschrift und Datum",
+  "anexo": "FOTOANHANG",
+  "foto": "Foto {n}",
+  "pie": "Angebot Nr. {n}",
+  "pagina": "Seite {i} von {n}",
+  "impuesto": "MwSt.",
+  "whatsapp": "Guten Tag{nombre}, anbei erhalten Sie das Angebot{titulo}: {total} (inkl. {impuesto}). Bei Fragen stehe ich Ihnen gerne zur Verfügung.",
+  "whatsappTitulo": " für „{titulo}“",
+  "unidades": {
+   "ud": "Stk.",
+   "m²": "m²",
+   "ml": "lfm",
+   "m³": "m³",
+   "h": "Std.",
+   "kg": "kg",
+   "l": "l",
+   "PA": "Pauschale"
+  },
+  "_muestras": [
+   [
+    480,
+    "480,00 €",
+    "480"
+   ],
+   [
+    1200.5,
+    "1.200,50 €",
+    "1.200,5"
+   ],
+   [
+    612,
+    "612,00 €",
+    "612"
+   ],
+   [
+    2.4,
+    "2,40 €",
+    "2,4"
+   ],
+   [
+    12345.67,
+    "12.345,67 €",
+    "12.345,67"
+   ],
+   [
+    1008,
+    "1.008,00 €",
+    "1.008"
+   ]
+  ],
+  "_fecha": "25. Dezember 2026",
+  "_fecha30": "24. Januar 2027"
+ },
+ "fr": {
+  "documento": "Devis",
+  "cabecera": "DEVIS",
+  "numero": "N°",
+  "fecha": "Date",
+  "validoHasta": "Valable jusqu'au",
+  "cliente": "CLIENT",
+  "obra": "CHANTIER",
+  "obraPorDefecto": "Chantier",
+  "descripcion": "DÉSIGNATION",
+  "ud": "UNITÉ",
+  "cant": "QTÉ",
+  "precio": "PRIX U.",
+  "importe": "MONTANT",
+  "continuacion": "Devis n° {n} (suite)",
+  "totalCapitulo": "Total {capitulo}",
+  "totalCorto": "Total",
+  "subtotal": "Sous-total",
+  "beneficio": "Marge bénéficiaire {pct} %",
+  "descuentoPct": "Remise {pct} %",
+  "descuento": "Remise",
+  "baseImponible": "Total HT",
+  "lineaImpuesto": "{impuesto} {pct} %",
+  "total": "TOTAL TTC",
+  "observaciones": "OBSERVATIONS",
+  "formaPago": "MODALITÉS DE PAIEMENT",
+  "condiciones": "CONDITIONS",
+  "conforme": "BON POUR ACCORD",
+  "firmaFecha": "Signature et date",
+  "anexo": "ANNEXE PHOTOGRAPHIQUE",
+  "foto": "Photo {n}",
+  "pie": "Devis n° {n}",
+  "pagina": "Page {i} sur {n}",
+  "impuesto": "TVA",
+  "whatsapp": "Bonjour{nombre}, veuillez trouver ci-joint le devis{titulo} : {total} ({impuesto} incluse). Je reste à votre disposition pour toute question.",
+  "whatsappTitulo": " pour « {titulo} »",
+  "unidades": {
+   "ud": "u",
+   "m²": "m²",
+   "ml": "ml",
+   "m³": "m³",
+   "h": "h",
+   "kg": "kg",
+   "l": "l",
+   "PA": "forfait"
+  },
+  "_muestras": [
+   [
+    480,
+    "480,00 €",
+    "480"
+   ],
+   [
+    1200.5,
+    "1 200,50 €",
+    "1 200,5"
+   ],
+   [
+    612,
+    "612,00 €",
+    "612"
+   ],
+   [
+    2.4,
+    "2,40 €",
+    "2,4"
+   ],
+   [
+    12345.67,
+    "12 345,67 €",
+    "12 345,67"
+   ],
+   [
+    1008,
+    "1 008,00 €",
+    "1 008"
+   ]
+  ],
+  "_fecha": "25 décembre 2026",
+  "_fecha30": "24 janvier 2027"
+ },
+ "it": {
+  "documento": "Preventivo",
+  "cabecera": "PREVENTIVO",
+  "numero": "N.",
+  "fecha": "Data",
+  "validoHasta": "Valido fino al",
+  "cliente": "CLIENTE",
+  "obra": "CANTIERE",
+  "obraPorDefecto": "Cantiere",
+  "descripcion": "DESCRIZIONE",
+  "ud": "U.M.",
+  "cant": "Q.TÀ",
+  "precio": "PREZZO",
+  "importe": "IMPORTO",
+  "continuacion": "Preventivo n. {n} (segue)",
+  "totalCapitulo": "Totale {capitulo}",
+  "totalCorto": "Totale",
+  "subtotal": "Subtotale",
+  "beneficio": "Utile d'impresa {pct} %",
+  "descuentoPct": "Sconto {pct} %",
+  "descuento": "Sconto",
+  "baseImponible": "Imponibile",
+  "lineaImpuesto": "{impuesto} {pct} %",
+  "total": "TOTALE",
+  "observaciones": "NOTE",
+  "formaPago": "MODALITÀ DI PAGAMENTO",
+  "condiciones": "CONDIZIONI",
+  "conforme": "PER ACCETTAZIONE DEL CLIENTE",
+  "firmaFecha": "Firma e data",
+  "anexo": "ALLEGATO FOTOGRAFICO",
+  "foto": "Foto {n}",
+  "pie": "Preventivo n. {n}",
+  "pagina": "Pagina {i} di {n}",
+  "impuesto": "IVA",
+  "whatsapp": "Buongiorno{nombre}, le invio il preventivo{titulo}: {total} ({impuesto} inclusa). Resto a disposizione per qualsiasi chiarimento.",
+  "whatsappTitulo": " per «{titulo}»",
+  "unidades": {
+   "ud": "pz",
+   "m²": "m²",
+   "ml": "ml",
+   "m³": "m³",
+   "h": "h",
+   "kg": "kg",
+   "l": "l",
+   "PA": "a corpo"
+  },
+  "_muestras": [
+   [
+    480,
+    "480,00 €",
+    "480"
+   ],
+   [
+    1200.5,
+    "1.200,50 €",
+    "1.200,5"
+   ],
+   [
+    612,
+    "612,00 €",
+    "612"
+   ],
+   [
+    2.4,
+    "2,40 €",
+    "2,4"
+   ],
+   [
+    12345.67,
+    "12.345,67 €",
+    "12.345,67"
+   ],
+   [
+    1008,
+    "1.008,00 €",
+    "1.008"
+   ]
+  ],
+  "_fecha": "25 dicembre 2026",
+  "_fecha30": "24 gennaio 2027"
+ },
+ "pt": {
+  "documento": "Orçamento",
+  "cabecera": "ORÇAMENTO",
+  "numero": "N.º",
+  "fecha": "Data",
+  "validoHasta": "Válido até",
+  "cliente": "CLIENTE",
+  "obra": "OBRA",
+  "obraPorDefecto": "Obra",
+  "descripcion": "DESCRIÇÃO",
+  "ud": "UN.",
+  "cant": "QTD.",
+  "precio": "PREÇO",
+  "importe": "VALOR",
+  "continuacion": "Orçamento n.º {n} (continuação)",
+  "totalCapitulo": "Total {capitulo}",
+  "totalCorto": "Total",
+  "subtotal": "Subtotal",
+  "beneficio": "Margem de lucro {pct} %",
+  "descuentoPct": "Desconto {pct} %",
+  "descuento": "Desconto",
+  "baseImponible": "Base tributável",
+  "lineaImpuesto": "{impuesto} {pct} %",
+  "total": "TOTAL",
+  "observaciones": "OBSERVAÇÕES",
+  "formaPago": "FORMA DE PAGAMENTO",
+  "condiciones": "CONDIÇÕES",
+  "conforme": "ACEITAÇÃO DO CLIENTE",
+  "firmaFecha": "Assinatura e data",
+  "anexo": "ANEXO FOTOGRÁFICO",
+  "foto": "Fotografia {n}",
+  "pie": "Orçamento n.º {n}",
+  "pagina": "Página {i} de {n}",
+  "impuesto": "IVA",
+  "whatsapp": "Bom dia{nombre}, envio-lhe o orçamento{titulo}: {total} ({impuesto} incluído). Fico ao dispor para qualquer esclarecimento.",
+  "whatsappTitulo": " de «{titulo}»",
+  "unidades": {
+   "ud": "un.",
+   "m²": "m²",
+   "ml": "ml",
+   "m³": "m³",
+   "h": "h",
+   "kg": "kg",
+   "l": "l",
+   "PA": "vg"
+  },
+  "_muestras": [
+   [
+    480,
+    "480,00 €",
+    "480"
+   ],
+   [
+    1200.5,
+    "1200,50 €",
+    "1200,5"
+   ],
+   [
+    612,
+    "612,00 €",
+    "612"
+   ],
+   [
+    2.4,
+    "2,40 €",
+    "2,4"
+   ],
+   [
+    12345.67,
+    "12 345,67 €",
+    "12 345,67"
+   ],
+   [
+    1008,
+    "1008,00 €",
+    "1008"
+   ]
+  ],
+  "_fecha": "25 de dezembro de 2026",
+  "_fecha30": "24 de janeiro de 2027"
+ },
+ "nl": {
+  "documento": "Offerte",
+  "cabecera": "OFFERTE",
+  "numero": "Nr.",
+  "fecha": "Datum",
+  "validoHasta": "Geldig tot",
+  "cliente": "KLANT",
+  "obra": "PROJECT",
+  "obraPorDefecto": "Project",
+  "descripcion": "OMSCHRIJVING",
+  "ud": "EENH.",
+  "cant": "AANTAL",
+  "precio": "PRIJS",
+  "importe": "BEDRAG",
+  "continuacion": "Offerte nr. {n} (vervolg)",
+  "totalCapitulo": "Totaal {capitulo}",
+  "totalCorto": "Totaal",
+  "subtotal": "Subtotaal",
+  "beneficio": "Winstopslag {pct}%",
+  "descuentoPct": "Korting {pct}%",
+  "descuento": "Korting",
+  "baseImponible": "Bedrag excl. btw",
+  "lineaImpuesto": "{impuesto} {pct}%",
+  "total": "TOTAAL",
+  "observaciones": "OPMERKINGEN",
+  "formaPago": "BETALINGSVOORWAARDEN",
+  "condiciones": "VOORWAARDEN",
+  "conforme": "VOOR AKKOORD KLANT",
+  "firmaFecha": "Handtekening en datum",
+  "anexo": "FOTOBIJLAGE",
+  "foto": "Foto {n}",
+  "pie": "Offerte nr. {n}",
+  "pagina": "Pagina {i} van {n}",
+  "impuesto": "btw",
+  "whatsapp": "Goedendag{nombre}, hierbij ontvangt u de offerte{titulo}: {total} (incl. {impuesto}). Heeft u vragen, dan hoor ik dat graag.",
+  "whatsappTitulo": " voor ‘{titulo}’",
+  "unidades": {
+   "ud": "st.",
+   "m²": "m²",
+   "ml": "str. m",
+   "m³": "m³",
+   "h": "uur",
+   "kg": "kg",
+   "l": "l",
+   "PA": "post"
+  },
+  "_muestras": [
+   [
+    480,
+    "€ 480,00",
+    "480"
+   ],
+   [
+    1200.5,
+    "€ 1.200,50",
+    "1.200,5"
+   ],
+   [
+    612,
+    "€ 612,00",
+    "612"
+   ],
+   [
+    2.4,
+    "€ 2,40",
+    "2,4"
+   ],
+   [
+    12345.67,
+    "€ 12.345,67",
+    "12.345,67"
+   ],
+   [
+    1008,
+    "€ 1.008,00",
+    "1.008"
+   ]
+  ],
+  "_fecha": "25 december 2026",
+  "_fecha30": "24 januari 2027"
+ },
+ "pl": {
+  "documento": "Oferta",
+  "cabecera": "OFERTA",
+  "numero": "Nr",
+  "fecha": "Data",
+  "validoHasta": "Ważna do",
+  "cliente": "KLIENT",
+  "obra": "OBIEKT",
+  "obraPorDefecto": "Obiekt",
+  "descripcion": "OPIS",
+  "ud": "J.M.",
+  "cant": "ILOŚĆ",
+  "precio": "CENA",
+  "importe": "WARTOŚĆ",
+  "continuacion": "Oferta nr {n} (ciąg dalszy)",
+  "totalCapitulo": "Razem {capitulo}",
+  "totalCorto": "Razem",
+  "subtotal": "Suma częściowa",
+  "beneficio": "Zysk {pct}%",
+  "descuentoPct": "Rabat {pct}%",
+  "descuento": "Rabat",
+  "baseImponible": "Wartość netto",
+  "lineaImpuesto": "{impuesto} {pct}%",
+  "total": "RAZEM",
+  "observaciones": "UWAGI",
+  "formaPago": "FORMA PŁATNOŚCI",
+  "condiciones": "WARUNKI",
+  "conforme": "AKCEPTACJA KLIENTA",
+  "firmaFecha": "Podpis i data",
+  "anexo": "ZAŁĄCZNIK FOTOGRAFICZNY",
+  "foto": "Zdjęcie {n}",
+  "pie": "Oferta nr {n}",
+  "pagina": "Strona {i} z {n}",
+  "impuesto": "VAT",
+  "whatsapp": "Dzień dobry{nombre}, przesyłam ofertę{titulo}: {total} (z {impuesto}). W razie pytań pozostaję do dyspozycji.",
+  "whatsappTitulo": " na „{titulo}”",
+  "unidades": {
+   "ud": "szt.",
+   "m²": "m²",
+   "ml": "mb",
+   "m³": "m³",
+   "h": "godz.",
+   "kg": "kg",
+   "l": "l",
+   "PA": "ryczałt"
+  },
+  "_muestras": [
+   [
+    480,
+    "480,00 €",
+    "480"
+   ],
+   [
+    1200.5,
+    "1200,50 €",
+    "1200,5"
+   ],
+   [
+    612,
+    "612,00 €",
+    "612"
+   ],
+   [
+    2.4,
+    "2,40 €",
+    "2,4"
+   ],
+   [
+    12345.67,
+    "12 345,67 €",
+    "12 345,67"
+   ],
+   [
+    1008,
+    "1008,00 €",
+    "1008"
+   ]
+  ],
+  "_fecha": "25 grudnia 2026",
+  "_fecha30": "24 stycznia 2027"
+ },
+ "ro": {
+  "documento": "Ofertă",
+  "cabecera": "OFERTĂ",
+  "numero": "Nr.",
+  "fecha": "Data",
+  "validoHasta": "Valabilă până la",
+  "cliente": "CLIENT",
+  "obra": "LUCRARE",
+  "obraPorDefecto": "Lucrare",
+  "descripcion": "DESCRIERE",
+  "ud": "U.M.",
+  "cant": "CANT.",
+  "precio": "PREȚ",
+  "importe": "VALOARE",
+  "continuacion": "Oferta nr. {n} (continuare)",
+  "totalCapitulo": "Total {capitulo}",
+  "totalCorto": "Total",
+  "subtotal": "Subtotal",
+  "beneficio": "Profit {pct}%",
+  "descuentoPct": "Reducere {pct}%",
+  "descuento": "Reducere",
+  "baseImponible": "Bază de impozitare",
+  "lineaImpuesto": "{impuesto} {pct}%",
+  "total": "TOTAL",
+  "observaciones": "OBSERVAȚII",
+  "formaPago": "MODALITATE DE PLATĂ",
+  "condiciones": "CONDIȚII",
+  "conforme": "ACCEPTUL CLIENTULUI",
+  "firmaFecha": "Semnătură și dată",
+  "anexo": "ANEXĂ FOTOGRAFICĂ",
+  "foto": "Fotografia {n}",
+  "pie": "Oferta nr. {n}",
+  "pagina": "Pagina {i} din {n}",
+  "impuesto": "TVA",
+  "whatsapp": "Bună ziua{nombre}, vă trimit oferta{titulo}: {total} ({impuesto} inclus). Pentru orice întrebare, vă stau la dispoziție.",
+  "whatsappTitulo": " pentru „{titulo}”",
+  "unidades": {
+   "ud": "buc.",
+   "m²": "m²",
+   "ml": "ml",
+   "m³": "m³",
+   "h": "oră",
+   "kg": "kg",
+   "l": "l",
+   "PA": "forfetar"
+  },
+  "_muestras": [
+   [
+    480,
+    "480,00 €",
+    "480"
+   ],
+   [
+    1200.5,
+    "1.200,50 €",
+    "1.200,5"
+   ],
+   [
+    612,
+    "612,00 €",
+    "612"
+   ],
+   [
+    2.4,
+    "2,40 €",
+    "2,4"
+   ],
+   [
+    12345.67,
+    "12.345,67 €",
+    "12.345,67"
+   ],
+   [
+    1008,
+    "1.008,00 €",
+    "1.008"
+   ]
+  ],
+  "_fecha": "25 decembrie 2026",
+  "_fecha30": "24 ianuarie 2027"
+ }
+}

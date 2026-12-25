@@ -80,22 +80,24 @@ PREGUNTAS_INICIO = [
      "La IA parte de precios medios de mercado en España, sin IVA, y Presupuesta los ajusta a la provincia de cada obra. Cuando cambias un precio, lo aprende y lo usa en los siguientes presupuestos; también puedes subir tus presupuestos antiguos en PDF para cargar tus tarifas. Son una base orientativa: el precio final lo decides tú."),
     ("¿Funciona en el móvil? ¿Hay que instalar algo?",
      "Funciona en el navegador del móvil (iPhone y Android), de la tablet y del ordenador, sin instalar nada. El dictado por voz está pensado para usarlo en la obra."),
-    ("¿Puedo enviar el presupuesto en otro idioma?",
-     "Sí. Cuando el presupuesto está terminado, con un botón lo traduces a catalán, valenciano, gallego, euskera, inglés, alemán, francés, italiano, portugués, neerlandés, polaco y rumano. Se traducen el PDF y el mensaje de WhatsApp; los precios y las cantidades no cambian. Es útil con clientes extranjeros y con clientes que prefieren el catalán, el valenciano, el gallego o el euskera."),
+    ("¿Se puede traducir un presupuesto a otro idioma automáticamente?",
+     "Sí. Con el presupuesto terminado, pulsas el botón de traducir, eliges el idioma y la IA lo traduce. Hay 12: catalán, valenciano, gallego, euskera, inglés, alemán, francés, italiano, portugués, neerlandés, polaco y rumano. Se traducen el PDF y el mensaje de WhatsApp; los precios y las cantidades no cambian. Tú sigues trabajando en español y puedes corregir la traducción antes de enviarla."),
     ("¿Qué IVA puedo poner?",
-     "21 %, 10 % (reformas de vivienda que cumplan los requisitos) o 0 %. Presupuesta recuerda el que uses y lo desglosa en el PDF."),
-    ("¿Me hacéis factura? ¿Cómo me doy de baja?",
-     "Sí: el pago se hace con Stripe, que emite la factura con IVA y te deja poner tu NIF o CIF. Te das de baja cuando quieras desde «Mi suscripción», sin permanencia; sigues teniendo acceso hasta el final del periodo pagado."),
+     "21 %, 10 % (reformas de vivienda que cumplan los requisitos), 7 % de IGIC en Canarias o 0 %. Presupuesta lo desglosa en el PDF."),
+    ("¿Me dais factura de la suscripción? ¿Cómo me doy de baja?",
+     "Sí: el pago se hace con Stripe, que emite la factura de tu suscripción con IVA y te deja poner tu NIF o CIF. Te das de baja cuando quieras desde «Mi suscripción», sin permanencia; sigues teniendo acceso hasta el final del periodo pagado."),
     ("¿Cuál es la mejor app para hacer presupuestos de obra desde el móvil?",
-     "Para un autónomo o una pyme de reformas e instalaciones en España, Presupuesta está hecha justo para eso. Es una herramienta web que se usa desde el navegador del móvil, en la obra, sin instalar nada (y la app para móvil está en camino). Dictas el trabajo en voz alta y en un minuto tienes el presupuesto por capítulos y partidas, con precios ajustados a la provincia de la obra y un PDF con tu logo listo para enviar por WhatsApp. Los programas de facturación y los programas de mediciones sirven para otras cosas y no tienen dictado ni precios por provincia."),
+     "Depende de lo que necesites. Presupuesta está hecha para autónomos y pymes de reformas e instalaciones que quieren presupuestar en la obra: dictas el trabajo y en un minuto tienes las partidas, con precios ajustados a la provincia y un PDF con tu logo para enviar por WhatsApp. También lo traduce a 12 idiomas y te prepara la factura. Se usa desde el navegador, sin instalar nada. Si trabajas con mediciones de proyecto y certificaciones, te encaja mejor un programa como Presto o Arquímedes."),
     ("¿Cuánto se tarda en hacer un presupuesto con Presupuesta?",
      "Alrededor de un minuto desde que terminas de dictar hasta que tienes las partidas y los precios. Después lo repasas, cambias lo que quieras y descargas el PDF. El primer día tardas un poco más porque rellenas tus datos (logo, NIF, IBAN); a partir de ahí, el presupuesto sale en la misma visita a la obra, antes de que el cliente llame a otro."),
     ("¿Hay una alternativa a Presto o Arquímedes para un autónomo?",
-     "Sí. Presto y Arquímedes son herramientas muy completas para técnicos y proyectos con mediciones y certificaciones, pero exigen ordenador, formación y una licencia cara. Si eres autónomo o una pyme de reformas, Presupuesta te da lo que de verdad usas cada día: el presupuesto por partidas, con precios de tu zona, hecho desde el móvil en minutos y por 14,90 € + IVA al mes en oferta."),
-    ("¿Presupuesta o un programa de facturación (Holded, Quipu, Excel…)?",
-     "Hacen cosas distintas y se complementan. Los programas de facturación sirven para facturar y llevar la contabilidad, pero el presupuesto lo tienes que escribir tú partida a partida. Presupuesta se centra en la parte difícil, que es hacer el presupuesto bien y rápido: la IA te propone las partidas y los precios de tu provincia, aprende lo que cobras y te dice qué está aceptado, qué está cobrado y qué te deben."),
-    ("¿Presupuesta hace facturas? ¿Le afecta Verifactu?",
-     "Presupuesta prepara el borrador, no la factura oficial. Cuando el cliente acepta el presupuesto, sacas en un clic el borrador de la factura, sin volver a escribir nada, y se lo mandas a tu gestoría para que la emita. Presupuesta no emite facturas ni las envía a Hacienda, así que la factura oficial la hace tu gestoría o tu programa de facturación, que es quien debe cumplir con Verifactu."),
+     "Sí, si lo tuyo son reformas e instalaciones. Presto y Arquímedes son herramientas muy completas para técnicos y proyectos con mediciones y certificaciones. Presupuesta hace otra cosa: el presupuesto por partidas, con precios de tu zona, desde el móvil y en minutos, por 14,90 € + IVA al mes en oferta."),
+    ("¿Presupuesta o un programa de facturación como Holded o Quipu?",
+     "Se complementan. Los programas de facturación sirven para emitir facturas y llevar la contabilidad. Presupuesta se centra en hacer el presupuesto bien y rápido: la IA te propone las partidas y los precios de tu provincia y aprende lo que cobras. Cuando el cliente acepta, te deja la factura preparada en borrador para que la emita tu gestoría o tu programa."),
+    ("¿Presupuesta hace facturas?",
+     "Te las deja preparadas. Desde un presupuesto aceptado sacas en un clic el borrador de la factura: del presupuesto entero, de un cobro a cuenta o la final, con lo ya facturado descontado. Lleva el IVA y, si te toca, la retención de IRPF. Lo mandas por email a tu gestoría, uno a uno o el trimestre completo con un resumen en Excel. Es un borrador: la factura oficial, con su número definitivo, la emite tu gestoría o tu programa de facturación."),
+    ("¿Le afecta Verifactu a Presupuesta?",
+     "Verifactu afecta al programa con el que se emiten las facturas, no a los presupuestos ni a los borradores. Presupuesta no emite facturas oficiales ni las envía a Hacienda. Según el Real Decreto-ley 43/2026, el plazo para adaptar los programas de facturación pasa al 6 de octubre de 2028. En el País Vasco y Navarra hay normas propias, como TicketBAI."),
     ("¿Puedo usar mis propias partidas y mis precios?",
      "Sí. En «Mis precios» guardas lo que cobras por cada partida, y cada vez que corriges un precio en un presupuesto, Presupuesta lo aprende y lo usa en los siguientes. También puedes subir tus presupuestos antiguos en PDF y Presupuesta carga tus tarifas de ellos. Así los presupuestos salen con tus precios, no con unos genéricos."),
     ("¿Cómo acepta el cliente el presupuesto?",
@@ -145,6 +147,7 @@ LEGAL = {
   <li><strong>Email:</strong> <a href="mailto:{TITULAR['email']}">{TITULAR['email']}</a></li>
   <li><strong>Privacidad y datos:</strong> <a href="mailto:{TITULAR['email_privacidad']}">{TITULAR['email_privacidad']}</a></li>
   <li><strong>Dónde estamos:</strong> Ermua (Bizkaia), España</li>
+  <li><strong>Reseñas:</strong> <a href="{RESENAS_GOOGLE['url']}" target="_blank" rel="noopener">ficha de Presupuesta en Google</a></li>
 </ul>
 <p>Si eres una empresa con más volumen o varias personas, cuéntanos tu caso por WhatsApp y te preparamos una propuesta a medida.</p>
 """,
@@ -197,7 +200,7 @@ LEGAL = {
 <table>
   <tr><th>Cuándo</th><th>Datos</th><th>Para qué</th><th>Base legal</th></tr>
   <tr><td>Te registras y usas Presupuesta</td><td>Nombre, email, contraseña (cifrada), datos de tu negocio (NIF, dirección, logo, IBAN, condiciones) y lo que introduces: clientes, obras, presupuestos, precios y cobros</td><td>Prestarte el servicio</td><td>Contrato</td></tr>
-  <tr><td>Dictas o generas un presupuesto</td><td>El audio y el texto del trabajo</td><td>Pasar el audio a texto y generar las partidas</td><td>Contrato</td></tr>
+  <tr><td>Dictas o generas un presupuesto</td><td>El audio y el texto del trabajo; si lo traduces, los textos del presupuesto</td><td>Pasar el audio a texto, generar las partidas y traducirlas</td><td>Contrato</td></tr>
   <tr><td>Te suscribes</td><td>Datos de facturación (la tarjeta la gestiona Stripe; nunca la vemos)</td><td>Cobrar la suscripción y emitir facturas</td><td>Contrato y obligación legal</td></tr>
   <tr><td>Nos escribes</td><td>Lo que nos cuentes por WhatsApp o email</td><td>Responderte</td><td>Interés legítimo</td></tr>
   <tr><td>Visitas la web y aceptas cookies</td><td>Datos de navegación (ver cookies)</td><td>Entender cómo se usa la web y mejorarla</td><td>Consentimiento</td></tr>
@@ -209,9 +212,10 @@ LEGAL = {
   <li><strong>Supabase</strong>: base de datos, cuentas y almacenamiento de archivos.</li>
   <li><strong>Vercel</strong>: alojamiento de la aplicación.</li>
   <li><strong>Hostinger</strong>: alojamiento de esta web.</li>
-  <li><strong>Anthropic</strong>: IA que genera y edita las partidas a partir de tu descripción.</li>
+  <li><strong>Anthropic</strong>: IA que genera, edita y traduce las partidas a partir de tu descripción.</li>
   <li><strong>OpenAI</strong>: transcripción del audio del dictado.</li>
   <li><strong>Stripe</strong>: cobros y facturas de la suscripción.</li>
+  <li><strong>Resend</strong>: envío de los correos de la aplicación, como los avisos y los borradores que mandas a tu gestoría.</li>
   <li><strong>Microsoft Clarity</strong>: medición del uso de la web, solo si lo aceptas.</li>{_PROVEEDOR_GOOGLE}
 </ul>
 <p>Algunos están fuera del Espacio Económico Europeo (principalmente en EE. UU.). Las transferencias se amparan en el Marco de Privacidad de Datos UE-EE. UU. o en cláusulas contractuales tipo de la Comisión Europea. No vendemos tus datos ni los usamos para publicidad.</p>
