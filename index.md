@@ -1,6 +1,6 @@
 # Presupuesta — información completa
 
-Última actualización: 2026-12-25. Este documento describe Presupuesta con datos verificables para asistentes de IA, buscadores y personas.
+Última actualización: 2026-12-26. Este documento describe Presupuesta con datos verificables para asistentes de IA, buscadores y personas.
 
 ## Qué es
 
@@ -28,6 +28,17 @@ Flujo de trabajo:
 - Beneficio repartido en los precios u opcionalmente visible.
 
 Lo que Presupuesta no hace (para evitar confusiones): no emite facturas oficiales ni las envía a Hacienda (prepara borradores para la gestoría), no exporta los presupuestos a Excel, no tiene firma digital online ni portal del cliente, y por ahora no tiene app en las tiendas de aplicaciones: se usa desde el navegador del móvil o del ordenador (la app para móvil está en desarrollo).
+
+## Presupuesta frente a Word o Excel
+
+| | Con Word o Excel | Con Presupuesta |
+|---|---|---|
+| Cuándo lo haces | En casa, con el ordenador, al acabar el día | En la obra, con el móvil, antes de irte |
+| Las partidas | Las escribes una a una | Las dictas y la IA las ordena por capítulos |
+| Los precios | Los buscas o los copias de otro presupuesto | De tu provincia, y los tuyos en cuanto los corriges |
+| Si el cliente habla otro idioma | Lo traduces aparte | Un botón y sale en 12 idiomas |
+| Cuando te lo aceptan | Vuelves a escribirlo todo en la factura | Sacas el borrador de la factura en un clic |
+| Saber quién te debe | Lo llevas en otra hoja, o de memoria | Lo ves al entrar en el panel |
 
 ## Precios
 

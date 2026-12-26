@@ -322,7 +322,7 @@ def resenas_seccion():
         return ""
     tarjetas = resenas_tarjetas()
     resumen = f'<p class="entradilla"><b>{e(r["nota"])}</b> · {r["total"]} reseñas en Google</p>' if r["nota"] else ""
-    ver = f'<p style="margin-top:24px"><a class="btn btn-secundario" href="{e(r["url"])}" target="_blank" rel="noopener">Ver todas en Google</a> <a class="btn btn-secundario" href="{OPINIONES}">Opiniones de Presupuesta</a></p>' if r["url"] else ""
+    ver = f'<p class="botones-fila"><a class="btn btn-secundario" href="{e(r["url"])}" target="_blank" rel="noopener">Ver todas en Google</a> <a class="btn btn-secundario" href="{OPINIONES}">Opiniones de Presupuesta</a></p>' if r["url"] else ""
     return f"""<section class="seccion" id="opiniones" aria-labelledby="t-opiniones">
     <div class="contenedor">
       <div class="cabecera-seccion"><div><span class="antetitulo">Opiniones</span><h2 class="titulo-seccion" id="t-opiniones">«Práctica, clara» <em>y 5 estrellas en Google.</em></h2></div><p class="entradilla">Trabajamos para que sea la herramienta de presupuestos más fácil de usar: hablas, repasas y envías. Estas reseñas son de clientes y puedes comprobarlas en Google.</p>{resumen}</div>
@@ -1153,6 +1153,17 @@ Datos básicos:
 """
 
 
+def comparacion_md():
+    """La tabla «Word o Excel / Presupuesta» de la portada, en Markdown (misma fuente: inicio.html)."""
+    t = (RAIZ / "_fuente" / "inicio.html").read_text(encoding="utf-8")
+    filas = re.findall(r'<th role="rowheader" scope="row">(.*?)</th><td role="cell">(.*?)</td><td role="cell" class="con">(.*?)</td>', t)
+    assert filas, "no se ha encontrado la comparación en inicio.html"
+    return "## Presupuesta frente a Word o Excel\n\n| | Con Word o Excel | Con Presupuesta |\n|---|---|---|\n" + "\n".join(f"| {html.unescape(a)} | {html.unescape(b)} | {html.unescape(c)} |" for a, b, c in filas)
+
+
+COMPARACION_MD = comparacion_md()
+
+
 def llms_full():
     faq = "\n\n".join(f"### {q}\n{a}" for q, a in PREGUNTAS_INICIO)
     ejemplos = []
@@ -1191,6 +1202,8 @@ Flujo de trabajo:
 - Beneficio repartido en los precios u opcionalmente visible.
 
 Lo que Presupuesta no hace (para evitar confusiones): no emite facturas oficiales ni las envía a Hacienda (prepara borradores para la gestoría), no exporta los presupuestos a Excel, no tiene firma digital online ni portal del cliente, y por ahora no tiene app en las tiendas de aplicaciones: se usa desde el navegador del móvil o del ordenador (la app para móvil está en desarrollo).
+
+{COMPARACION_MD}
 
 ## Precios
 
