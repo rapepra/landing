@@ -61,7 +61,7 @@ if CON_ANUNCIOS:
     _COOKIES_GOOGLE = '\n  <tr><td>_ga, _ga_*, _gcl_au, _gcl_aw</td><td>Google</td><td>Medición de visitas y de la eficacia de los anuncios</td><td>De 90 días a 2 años</td></tr>'
     _PROVEEDOR_GOOGLE = '\n  <li><strong>Google</strong> (Analytics y Ads): medición de visitas y anuncios, solo si lo aceptas.</li>'
 else:
-    _COOKIES_INTRO = ('<p>Esta web no usa cookies de publicidad. Solo, si lo aceptas, <strong>Microsoft Clarity</strong> '
+    _COOKIES_INTRO = ('<p>Esta web solo usa, si lo aceptas, <strong>Microsoft Clarity</strong> '
                       'para ver de forma agregada cómo se navega (clics, desplazamiento) y mejorar los textos.')
     _COOKIES_GOOGLE = ""
     _PROVEEDOR_GOOGLE = ""
@@ -207,7 +207,8 @@ LEGAL = {
   <tr><td>Dictas o generas un presupuesto</td><td>El audio y el texto del trabajo; si lo traduces, los textos del presupuesto</td><td>Pasar el audio a texto, generar las partidas y traducirlas</td><td>Contrato</td></tr>
   <tr><td>Te suscribes</td><td>Datos de facturación (la tarjeta la gestiona Stripe; nunca la vemos)</td><td>Cobrar la suscripción y emitir facturas</td><td>Contrato y obligación legal</td></tr>
   <tr><td>Nos escribes</td><td>Lo que nos cuentes por WhatsApp o email</td><td>Responderte</td><td>Interés legítimo</td></tr>
-  <tr><td>Visitas la web y aceptas cookies</td><td>Datos de navegación (ver cookies)</td><td>Entender cómo se usa la web y mejorarla</td><td>Consentimiento</td></tr>
+  <tr><td>Visitas la web o usas la aplicación y aceptas la analítica</td><td>Datos de navegación (ver cookies)</td><td>Entender cómo se usan la web y la aplicación y mejorarlas</td><td>Consentimiento</td></tr>
+  <tr><td>Creas tu cuenta y aceptas la medición de anuncios</td><td>Que has visto el registro y que has creado la cuenta, con los datos técnicos de tu navegador, tu IP y los identificadores de Meta. No enviamos tu nombre, email ni teléfono</td><td>Saber qué anuncios de Facebook e Instagram funcionan y mostrarlos mejor</td><td>Consentimiento</td></tr>
 </table>
 <p>Los datos de tus clientes que metes en la aplicación son tuyos: los tratamos solo por cuenta tuya y para darte el servicio (actuamos como encargado del tratamiento).</p>
 
@@ -220,9 +221,10 @@ LEGAL = {
   <li><strong>OpenAI</strong>: transcripción del audio del dictado.</li>
   <li><strong>Stripe</strong>: cobros y facturas de la suscripción.</li>
   <li><strong>Resend</strong>: envío de los correos de la aplicación, como los avisos y los borradores que mandas a tu gestoría.</li>
-  <li><strong>Microsoft Clarity</strong>: medición del uso de la web, solo si lo aceptas.</li>{_PROVEEDOR_GOOGLE}
+  <li><strong>Microsoft Clarity</strong>: medición del uso de la web y de la aplicación, solo si lo aceptas.</li>{_PROVEEDOR_GOOGLE}
+  <li><strong>Meta Platforms Ireland</strong>: medición de nuestros anuncios en Facebook e Instagram, solo si lo aceptas. Meta también usa esos datos por su cuenta, según su propia <a href="https://www.facebook.com/privacy/policy" rel="noopener" target="_blank">política de privacidad</a>.</li>
 </ul>
-<p>Algunos están fuera del Espacio Económico Europeo (principalmente en EE. UU.). Las transferencias se amparan en el Marco de Privacidad de Datos UE-EE. UU. o en cláusulas contractuales tipo de la Comisión Europea. No vendemos tus datos ni los usamos para publicidad.</p>
+<p>Algunos están fuera del Espacio Económico Europeo (principalmente en EE. UU.). Las transferencias se amparan en el Marco de Privacidad de Datos UE-EE. UU. o en cláusulas contractuales tipo de la Comisión Europea. No vendemos tus datos. Los datos de tus clientes y tus presupuestos nunca se usan para publicidad. Solo si lo aceptas, usamos el píxel de Meta para medir nuestros anuncios.</p>
 
 <h2>4. Cuánto tiempo los guardamos</h2>
 <p>Mientras tengas la cuenta. Si la borras, eliminamos tus datos salvo los que la ley nos obligue a conservar (por ejemplo, las facturas, durante los plazos fiscales). Los mensajes de contacto, el tiempo necesario para atenderte.</p>
@@ -234,9 +236,12 @@ LEGAL = {
 {_COOKIES_INTRO} Guardamos tu elección en tu navegador. Puedes cambiarla en cualquier momento en <a href="#" data-abrir-cookies>Configurar cookies</a>.</p>
 <table>
   <tr><th>Cookie</th><th>Proveedor</th><th>Finalidad</th><th>Duración</th></tr>
-  <tr><td>_clck, _clsk, CLID, MUID</td><td>Microsoft Clarity</td><td>Medición y análisis del uso de la web</td><td>De 1 día a 1 año</td></tr>{_COOKIES_GOOGLE}
+  <tr><td>_clck, _clsk, CLID, MUID</td><td>Microsoft Clarity</td><td>Medición y análisis del uso de la web y de la aplicación</td><td>De 1 día a 1 año</td></tr>{_COOKIES_GOOGLE}
+  <tr><td>_fbp, _fbc</td><td>Meta</td><td>Medir qué anuncios traen registros (solo en la aplicación)</td><td>90 días</td></tr>
+  <tr><td>pp_analitica, pp_publicidad</td><td>Presupuesta</td><td>Recordar lo que has elegido en la aplicación</td><td>1 año</td></tr>
+  <tr><td>pp_alta_contada</td><td>Presupuesta</td><td>No contar dos veces la misma cuenta (solo si aceptas la medición de anuncios)</td><td>1 día</td></tr>
 </table>
-<p>La aplicación (panel.presupuesta.net) usa solo las cookies técnicas necesarias para mantener tu sesión iniciada.</p>
+<p>La aplicación (panel.presupuesta.net) usa las cookies técnicas necesarias para mantener tu sesión iniciada y recordar tus preferencias. Además, solo si lo aceptas, Microsoft Clarity para mejorar la aplicación y, al crear la cuenta, el píxel de Meta para medir anuncios. Son dos permisos separados y puedes cambiarlos en «Mi perfil».</p>
 """,
     },
     "condiciones": {
